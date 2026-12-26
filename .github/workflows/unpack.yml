@@ -1,0 +1,21 @@
+name: unpack
+on:
+  push:
+    branches: [main]
+    paths: ['*.zip']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          f=$(ls *.zip)
+          unzip -oq "$f"
+          rm "$f"
+          git config user.name KimWonhwa
+          git config user.email 89284358+KimWonhwa@users.noreply.github.com
+          git add -A
+          git commit -m "Add homepage files"
+          git push
