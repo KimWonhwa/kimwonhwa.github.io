@@ -3425,48 +3425,6 @@
    "from": ""
   },
   {
-   "id": "w73",
-   "group": "",
-   "title": "여좌천 AR 카드 실험",
-   "sub": "",
-   "by": "",
-   "year": "",
-   "medium": "AR, 카드",
-   "size": "",
-   "shows": [],
-   "text": "",
-   "images": [
-    {
-     "src": "img/t/W73.webp",
-     "w": 361,
-     "h": 326,
-     "cap": "",
-     "en": ""
-    }
-   ],
-   "videos": [],
-   "open": [
-    "year"
-   ],
-   "front": true,
-   "hidden": false,
-   "en": {
-    "title": "Yeojwacheon AR Card Test",
-    "sub": "",
-    "by": "",
-    "medium": "AR, cards",
-    "size": "",
-    "text": "",
-    "shows": [],
-    "from": ""
-   },
-   "draft": [
-    "title",
-    "medium"
-   ],
-   "from": ""
-  },
-  {
    "id": "w26",
    "group": "",
    "title": "Space Habitat – Lord of Light",
