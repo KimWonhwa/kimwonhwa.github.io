@@ -1,0 +1,3830 @@
+{
+ "site": {
+  "name": "김원화",
+  "bio": "미디어 아티스트 김원화는 서울대학교 서양화과를 졸업하고 같은 대학원에서 석사와 박사 학위를 받았다. 국립창원대학교 메타융합콘텐츠학부(문화기술융합학과) 조교수로 있다.\n\n기술 매체가 인간의 인지 능력과 존재 방식을 어떻게 변화시키는지 탐구한다.",
+  "shows": [
+   "2026 《Re-reflection: The Gaze Room》, Discourse on Art",
+   "2025 《Humans with AI》, 교보아트스페이스",
+   "2024 제24회 송은미술대상전, 송은",
+   "2022 《Room Room Room》, 스페이스9",
+   "2021 《Layered Room》, 라온숨",
+   "2019 《Splash into The Room》, Art Space Grove",
+   "2015 《Catedral MAX》, 더 미디엄/앨리스온",
+   "2012 제11회 금호영아티스트 《Launch Pad》, 금호미술관",
+   "2011 《Priapism》, 쿤스트독"
+  ],
+  "links": [
+   {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/@wonhwakim5038"
+   },
+   {
+    "name": "Vimeo",
+    "url": "https://vimeo.com/user36223965"
+   }
+  ],
+  "en": {
+   "name": "Kim Wonhwa",
+   "bio": "Wonhwa Kim is a media artist and Assistant Professor in the School of Meta-Convergence Content at Changwon National University, South Korea. He received his B.F.A., M.F.A., and D.F.A. in Painting from Seoul National University.\n\nWorking across interactive media and media art, his practice investigates how technological media—spanning virtual reality, real-time 3D video, and artificial intelligence—reconfigure human perception, subjectivity, and everyday modes of existence. After exploring the expansion of isolated personal spaces in his Layered Room series (2021–2022), he has developed The Human Mirror series (2024–), which inverts the conventional hierarchy of observation and expression by positioning AI as an observing Other.\n\nHis recent solo exhibitions include Re-reflection (Discourse on Art Gallery, 2026) and Humans with AI (Kyobo Art Space, 2025). He was a finalist for the 24th SongEun Art Award (2024), received the Best Artwork Award at the 2020 KOSMA Fall International Invitational Exhibition, and was selected as the 11th Kumho Young Artist (2012).",
+   "shows": [
+    "2026 “Re-reflection: The Gaze Room”, Discourse on Art, Seoul",
+    "2025 “Humans with AI”, Kyobo Art Space, Seoul",
+    "2024 24th SONGEUN Art Award Exhibition, SONGEUN, Seoul",
+    "2022 “Room Room Room”, Space9, Seoul",
+    "2021 “Layered Room”, Art Space Raonsum, Namyangju",
+    "2019 “Splash into The Room”, Art Space Grove, Seoul",
+    "2015 “Catedral MAX”, The Medium: Aliceon, Seoul",
+    "2012 11th Kumho Young Artist “Launch Pad”, Kumho Museum, Seoul",
+    "2011 “Priapism”, Kunstdoc, Seoul"
+   ]
+  },
+  "draft": [
+   "shows"
+  ]
+ },
+ "groups": [
+  {
+   "id": "mirror",
+   "name": "인간의 거울",
+   "years": "2024–2025",
+   "en": "The Human Mirror",
+   "text": "〈인간의 거울〉 시리즈 작업은 관객의 모습을 개인 PC에서 작동하는 로컬 시각 인식 LLM(Llama 3.2 vision)을 이용하여 분석하고 각 거울 특성을 갖는 LLM에 성격(인간처럼 보이는 외계인, 이상한 나라의 앨리스, 스페이스 오디세이의 HAL9000)을 부여하여 관객의 외면 분석을 통한 내면의 욕구를 예측하는 작품이다.\n\n인공지능 작품이 관객을 관찰하여 음성을 들려주는 체험 과정은 감상의 주체가 관객에서 인공지능 작품으로 전도되는 경험을 하게 한다. 관객은 전체 과정을 통해 내가 생각하는 ‘나’와 인간이 바라보는 ‘나’가 아닌 제3의 유사 인격체가 바라보는 ‘나’는 어떠한지 발견하게 된다. 이 과정은 단순히 수동성에 그치지 않고 재귀적 상상을 통해 관객이 자신의 모습을 다시 생각해보게 하는 계기가 될 수 있다.",
+   "from": "작품집, 2025",
+   "ent": "The Human Mirror series analyzes the appearance of visitors with a vision LLM (Llama 3.2 Vision) running locally on a personal computer. Each mirror’s LLM is given a character (an alien who looks human, Alice in Wonderland, HAL 9000 from A Space Odyssey), and from the outward appearance it predicts the desires within.\n\nAs the AI observes the visitors and speaks to them, the subject of viewing passes from the visitor to the work. Through the whole process, visitors discover how “I” appear, not to myself or to other people, but to a third, person-like being. This does not end in passivity. Through recursive imagination, it can lead visitors to think about themselves again.",
+   "enf": "Artist’s book, 2025",
+   "draft": [
+    "text"
+   ]
+  },
+  {
+   "id": "rereflection",
+   "name": "Re-reflection",
+   "years": "2026",
+   "en": "Re-reflection",
+   "text": "이 연작의 예술적 실험 요소는 ‘관찰과 표현 주체의 전도’이다. 일반적으로 전통적인 예술의 문법에서 감상의 주체는 관객이었고, 작품은 그 대상에 머물렀다. 그러나 본 작품이 상정하는 공간에서는 그 위계가 전복된다. 인공지능이 인간을 관찰하고 해석하는 주체로 격상되며, 반대로 관객은 기계의 시선에 의해 분석당하는 객체로 치환된다. 관객은 인공지능이라는 거울에 자신의 불안과 욕망을 투영하며, 이 인공적인 개입을 통해 자신의 파편화된 모습을 다시 마주하는 ‘재귀적 반사(Re-reflection)’의 굴레를 경험하게 된다.",
+   "from": "송은미술대상 25주년 기념전 출품 기획서, 2026",
+   "ent": "The artistic experiment of this series is the reversal of the subject of observation and expression. In the grammar of traditional art, the visitor was the subject who viewed, and the work remained the object. In the space imagined here, that hierarchy is overturned. Artificial intelligence rises to become the subject that observes and interprets humans, and visitors become objects analyzed by the gaze of a machine. They project their anxiety and desire onto the mirror of AI and, through this artificial intervention, enter a loop of Re-reflection in which they face their own fragmented image again.",
+   "enf": "Proposal for the 25th anniversary exhibition of the SONGEUN Art Award, 2026",
+   "draft": [
+    "text"
+   ]
+  },
+  {
+   "id": "flowing",
+   "name": "흐르는 방",
+   "years": "2024–2025",
+   "en": "Flowing Room",
+   "text": "",
+   "from": "",
+   "ent": "",
+   "enf": "",
+   "draft": []
+  },
+  {
+   "id": "scape",
+   "name": "Scape Lapse",
+   "years": "2024–2025",
+   "en": "Scape Lapse",
+   "text": "",
+   "from": "",
+   "ent": "",
+   "enf": "",
+   "draft": []
+  },
+  {
+   "id": "layered",
+   "name": "Layered Room",
+   "years": "2021–2022",
+   "en": "Layered Room",
+   "text": "나의 학생 시절 사물들 위에 어머니의 물건들이 겹겹이 쌓여 레이어를 형성한다. 방의 점유자가 바뀌면서 각자의 개인사가 퇴적되는 것은 고대의 유적이 지층 사이에서 시대별로 레이어를 이루며 발견되는 것과 유사하다.",
+   "from": "박사학위논문, 2024",
+   "ent": "My mother’s belongings pile up over the things of my school years and form layers. As the occupant of a room changes, each personal history settles there like sediment, much as ancient remains are found between the strata in layers, age by age.",
+   "enf": "Doctoral dissertation, 2024",
+   "draft": [
+    "text"
+   ]
+  },
+  {
+   "id": "drift",
+   "name": "표류-발견-이야기: 세운",
+   "years": "2021",
+   "en": "Drift-Detect-Narrative: Sewoon",
+   "text": "무작위 공간 탐색을 수행하는 봇(Bot)을 도입한다. 이 봇은 오랜 시간 동안 공간을 탐험하며 여기에서 발견한 장면에서 발견한 키워드를 바탕으로 이야기를 만든다. 가상공간 안에서 인공지능의 무수한 시도 과정 중 일어나는 다양한 상황들을 통해 공간에 대한 새로운 관점들을 발견할 수 있다.",
+   "from": "박사학위논문, 2024",
+   "ent": "A bot that explores space at random is introduced. It wanders the space for a long time and makes stories from the keywords it finds in the scenes it discovers. Through the many situations that arise as the AI tries again and again inside the virtual space, new points of view on that space can be found.",
+   "enf": "Doctoral dissertation, 2024",
+   "draft": [
+    "text"
+   ]
+  },
+  {
+   "id": "splash",
+   "name": "방으로 첨벙",
+   "years": "2019–2020",
+   "en": "Splash into the Room",
+   "text": "〈원룸 어드벤처〉와 〈방으로 첨벙〉의 방은 약 3×3m 내외의 작은 개인의 방을 3D 스캐닝을 통해 3D 모델로 입력받은 것이다. 이것을 약 9×9km의 공간으로 확장하여 개인사가 담긴 여러 사물들과 함께 제시한다.",
+   "from": "《방을 여행하는 방법》 작가노트, 2020",
+   "ent": "The rooms in One Room Adventure and Splash into the Room are small private rooms of about 3×3m, brought into a 3D model by scanning. They are extended into a space of about 9×9km and presented with the many objects that hold a personal history.",
+   "enf": "Artist note, “How to Travel a Room”, 2020",
+   "draft": [
+    "text"
+   ]
+  },
+  {
+   "id": "oneroom",
+   "name": "원룸 어드벤처",
+   "years": "2018",
+   "en": "One Room Adventure",
+   "text": "작은 방은 실재 규모에서는 매우 짧은 시간 안에 경험되어 버린다. 그러나 이 공간을 1000~3000배 확장하게 되면 마치 자연 속을 산책하는 것과 같이 오랜 시간을 두고 경험할 수 있다. 자연 속 인간이 그 숭고함 속에서 이야기를 만들어내듯 관객은 확장된 방에서 비교적 긴 시간 자유로운 체험을 하며 가상의 자연 속에서 2차적 상상력을 발휘할 수 있다.",
+   "from": "《방을 여행하는 방법》 작가노트, 2020",
+   "ent": "At its real size, a small room is experienced in a very short time. Extended a thousand to three thousand times, it can be experienced slowly, like a walk in nature. Just as people in nature make stories out of its sublimity, visitors to the extended room can move freely for a relatively long time and use a second imagination within a virtual nature.",
+   "enf": "Artist note, “How to Travel a Room”, 2020",
+   "draft": [
+    "text"
+   ]
+  },
+  {
+   "id": "catedral",
+   "name": "Catedral MAX",
+   "years": "2015",
+   "en": "Catedral MAX",
+   "text": "그 자체로 악인 빈곤으로부터 인류를 구원해 줄 것이라고 믿었던 발전의 마법은 더 이상 과거와 같은 기적을 일으키지 못하고 있다. 그러나 자본주의 발전론에 대한 대안은 실패한 것이 자명해졌고, 우리는 어떤 자리에 있든 삶을 유지하기 위해 자본주의 시스템 내에서 살아갈 수밖에 없음을 운명으로 받아들여야 한다. 영원한 발전에 대한 믿음은 오히려 유한한 물리적 세계 안에서 불안과 무기력으로 전이되고 있다.",
+   "from": "작가 포트폴리오, 2017",
+   "ent": "The magic of development, once believed to save humanity from poverty, an evil in itself, no longer works the miracles it did. Yet it has become clear that the alternatives to capitalist development have failed, and wherever we stand we must accept as our fate that we can only live within the capitalist system. In a finite physical world, faith in eternal development is instead turning into anxiety and helplessness.",
+   "enf": "Artist portfolio, 2017",
+   "draft": [
+    "text"
+   ]
+  },
+  {
+   "id": "launchpad",
+   "name": "Launch Pad",
+   "years": "2010–2017",
+   "en": "Launch Pad",
+   "text": "〈Launch Pad〉는 한국의 새로운 성장 동력원이 될 초고층 빌딩을 우주발사체(Space Launch Vehicle)로 비유하여 한국에서 건축물의 역할을 보여주고자 하였다. 선진국 간의 로켓 발사 경쟁은 국가적 위상과 과학적 업적을 과시하는 행위이며, 경제개발도상국가의 초고층타워 건설경쟁에서도 로켓과 마찬가지로, 미래에 대한 염원을 담은 남근숭배적인 상징성을 발견할 수 있다.",
+   "from": "작가 포트폴리오, 2017",
+   "ent": "Launch Pad likens the super-tall buildings that were to become Korea’s new engine of growth to space launch vehicles, and sets out to show the role that architecture plays in Korea. The race among advanced nations to launch rockets is a display of national standing and scientific achievement. In the race among developing economies to build super-tall towers, as with rockets, one finds a phallic symbolism that carries a longing for the future.",
+   "enf": "Artist portfolio, 2017",
+   "draft": [
+    "text"
+   ]
+  },
+  {
+   "id": "sustainable",
+   "name": "Sustainable World",
+   "years": "2009–2014",
+   "en": "Sustainable World",
+   "text": "〈Sustainable World〉에서는 반복적으로 생성, 부식되는 도시를 통해 미래를 향한 단일방향으로 끊임없이 전진하기만 하는 한국의 모습을 보여주고자 하였다. 한국은 과거 대규모 토목사업을 통해 전쟁을 극복하고 고도성장을 이루었다. 현재 고도성장이 멈추고 정체기에 접어든 한국은 과거를 동경하며 다시 고도성장기의 활력을 되찾는 것에 집중하고 있다.\n\n2000년대 초 한국의 슬로건이었던 ‘Dynamic Korea’는 이러한 열망을 보여준다. 그러나 ‘Dynamic Korea’는 전후 산업화와 경제개발이 만들어낸 결과물들이 미래의 전통을 만들어내지 못하고, 반복적인 재개발이 뿜어내는 에너지로 유지되는 한국의 모습을 국가적 정체성으로 받아들인 것이라고도 볼 수 있다.",
+   "from": "작가 포트폴리오, 2017",
+   "ent": "Through a city that is generated and corroded again and again, Sustainable World sets out to show a Korea that only ever advances, in a single direction, toward the future. Korea overcame war and achieved rapid growth through vast civil engineering projects. Now that rapid growth has stopped and stagnation has set in, the country longs for the past and concentrates on recovering the vitality of those years.\n\n“Dynamic Korea”, the national slogan of the early 2000s, shows this desire. But it can also be read as accepting, as a national identity, a Korea in which the products of postwar industrialization and economic development have failed to become a tradition for the future, and which is sustained by the energy given off by repeated redevelopment.",
+   "enf": "Artist portfolio, 2017",
+   "draft": [
+    "text"
+   ]
+  },
+  {
+   "id": "kimhyun",
+   "name": "김과현씨",
+   "years": "2007–2021",
+   "en": "Kim & Hyun",
+   "text": "김과현씨는 김원화, 현창민으로 구성된 뉴미디어 그룹으로 2007년 〈바나나맛 우유 시리즈〉 작업을 시작으로 공동 작업과 개인 작업을 병행하고 있다. 고도성장기인 80년대에 유년기를 보낸 개인적인 경험과, 한국의 역사와 정체성에 대한 탐구를 공유하며 작업을 진행하고 있다. 김과현씨 작업의 일관된 주제는 달콤한 유년기의 기억 속에 잠재되어 있는 잔인한 폭력성에 관한 것이다.",
+   "from": "김과현씨, 작가 포트폴리오, 2016",
+   "ent": "Kim & Hyun is a new media group formed by Kim Wonhwa and Hyun Changmin. Since the BANANA TASTED MILK series in 2007, they have worked both together and individually. They share the experience of a childhood in the 1980s, the years of rapid growth, and an inquiry into the history and identity of Korea. Their constant theme is the cruel violence that lies latent in sweet childhood memories.",
+   "enf": "Kim & Hyun, artist portfolio, 2016",
+   "draft": [
+    "text"
+   ]
+  }
+ ],
+ "works": [
+  {
+   "id": "w46",
+   "group": "mirror",
+   "title": "인간의 거울 1: Contact",
+   "sub": "The Human Mirror 1: Contact",
+   "by": "",
+   "year": "2024",
+   "medium": "Real-time generated video installation, mirror, VVVV, Llama 3",
+   "size": "300×285×600cm",
+   "shows": [
+    "제24회 송은미술대상전, 송은 3F(2024.12.17–2025.2.22)"
+   ],
+   "text": "생성형 인공지능은 그것을 설계한 인간조차 그 내부의 작동 상황을 완전히 파악할 수 없는 블랙박스 상태에 있다. 〈인간의 거울〉은 이러한 인공지능을 미지의 대상으로서 제시하고 거울의 터널 속에서 나와 닮았으나 내가 아닌 대상과 조우하는 작업이다.\n\n영화 〈어비스〉(1988)에서 미지의 존재는 물을 인간의 얼굴 형태로 변형시키고 인간과 대면한다. 또한 〈콘텍트〉(1997)에서 주인공 엘리 애로웨이는 외계 지성체와의 첫 만남에서 자신의 아버지 모습을 한 외계인과 만난다. 〈인간의 거울〉(2024)에서는 〈콘텍트〉처럼 관객의 모습과 유사한 인공지능 생성체를 만나게 된다. 인공지능이 인간과 닮으려는 태도는 관객에게 호기심과 감정적 친밀감을 일으킨다. 그러나 동시에 인간인 나를 대체할 수 있는 위협적 존재로서 공포와 이질감을 동시에 느끼게 한다.",
+   "images": [
+    {
+     "src": "img/w46-1.webp",
+     "w": 2000,
+     "h": 1109,
+     "cap": "제24회 송은미술대상전, 송은, 2024",
+     "en": "24th SONGEUN Art Award Exhibition, SONGEUN, Seoul, 2024"
+    },
+    {
+     "src": "img/w46-2.webp",
+     "w": 1331,
+     "h": 996,
+     "cap": "",
+     "en": ""
+    },
+    {
+     "src": "img/w46-4.webp",
+     "w": 1331,
+     "h": 999,
+     "cap": "",
+     "en": ""
+    },
+    {
+     "src": "img/w46-3.webp",
+     "w": 1600,
+     "h": 886,
+     "cap": "",
+     "en": ""
+    },
+    {
+     "src": "img/w46-6.webp",
+     "w": 719,
+     "h": 538,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/sXdIuwj-_Rw",
+     "title": "The Human Mirror1: Contact, 2024",
+     "length": "1:05",
+     "en": "The Human Mirror1: Contact, 2024"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "The Human Mirror 1: Contact",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video installation, mirror, VVVV, Llama 3",
+    "size": "300×285×600cm",
+    "text": "Generative artificial intelligence is a black box: not even the people who designed it can fully grasp what happens inside. The Human Mirror presents this intelligence as an unknown, and stages an encounter, inside a tunnel of mirrors, with something that resembles me and yet is not me.\n\nIn the film The Abyss (1988), an unknown being shapes water into a human face in order to meet human beings. In Contact (1997), Ellie Arroway meets an extraterrestrial intelligence for the first time in the form of her own father. In The Human Mirror (2024), as in Contact, visitors meet an AI-generated being that resembles them. The AI's effort to resemble humans awakens curiosity and a sense of intimacy. At the same time it brings fear and estrangement, as a threatening presence that could take the place of me, a human.",
+    "shows": [
+     "24th SONGEUN Art Award Exhibition, SONGEUN, 3F, Seoul (2024.12.17–2025.2.22)"
+    ],
+    "from": "Artist’s book, 2025"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "작품집, 2025"
+  },
+  {
+   "id": "w50",
+   "group": "mirror",
+   "title": "인간의 거울 2: Alice",
+   "sub": "The Human Mirror 2: Alice",
+   "by": "",
+   "year": "2025",
+   "medium": "Real-time generated video installation, QLED screens, wood, VVVV, Llama 3.2 Vision",
+   "size": "240×400×160cm",
+   "shows": [
+    "개인전 《Humans with AI》, 교보아트스페이스(2025.2.21–3.31), 삼성전자·삼성디스플레이·인텔 후원"
+   ],
+   "text": "〈인간의 거울 2: Alice〉의 인공지능은 〈이상한 나라의 앨리스〉와 같이 “글자가 많은 책은 지루하지만 호기심이 많은 소녀”로서 서점을 찾은 관객이 무엇에 관심을 가지고 있는지 관객의 모습을 통해 상상력을 펼친 답변을 제시한다.",
+   "images": [
+    {
+     "src": "img/w50-1.webp",
+     "w": 1600,
+     "h": 900,
+     "cap": "《Humans with AI》, 교보아트스페이스, 2025",
+     "en": "“Humans with AI”, Kyobo Art Space, Seoul, 2025"
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/rc9oJlnpOQY",
+     "title": "The Human Mirror 2: Alice",
+     "length": "1:32",
+     "en": "The Human Mirror 2: Alice"
+    }
+   ],
+   "open": [
+    "size"
+   ],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "The Human Mirror 2: Alice",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video installation, QLED screens, wood, VVVV, Llama 3.2 Vision",
+    "size": "240×400×160cm",
+    "text": "Like the heroine of Alice in Wonderland, the AI in The Human Mirror 2: Alice is “a girl who is bored by books with too many words, but full of curiosity”. From the way visitors to the bookstore look, it imagines what they might be interested in and answers with its imagination.",
+    "shows": [
+     "Solo exhibition “Humans with AI”, Kyobo Art Space, Seoul (2025.2.21–3.31), sponsored by Samsung Electronics, Samsung Display and Intel"
+    ],
+    "from": "Artist’s book, 2025"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "작품집, 2025"
+  },
+  {
+   "id": "w52",
+   "group": "mirror",
+   "title": "인간의 거울 3: HAL9000",
+   "sub": "The Human Mirror 3: HAL9000",
+   "by": "",
+   "year": "2025",
+   "medium": "Real-time generated video installation, QLED screens, VVVV, Llama 3.2 Vision",
+   "size": "500×180cm",
+   "shows": [
+    "개인전 《Humans with AI》, 교보아트스페이스(2025.2.21–3.31)"
+   ],
+   "text": "〈인간의 거울 3: HAL9000〉의 인공지능은 〈스페이스 오디세이〉의 인공지능 컴퓨터 HAL9000과 같이 “실수를 하지 않는 냉정한 컴퓨터”로서 관객의 모습으로부터 확률적 추론을 통해 그가 찾고 있을 가능성이 높은 주제에 대해 이야기한다.",
+   "images": [
+    {
+     "src": "img/w52-3.webp",
+     "w": 1800,
+     "h": 1005,
+     "cap": "《Humans with AI》, 교보아트스페이스, 2025",
+     "en": "“Humans with AI”, Kyobo Art Space, Seoul, 2025"
+    },
+    {
+     "src": "img/w52-2.webp",
+     "w": 1800,
+     "h": 1006,
+     "cap": "",
+     "en": ""
+    },
+    {
+     "src": "img/w52-1.webp",
+     "w": 1800,
+     "h": 1008,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/G3W4RYhySd4",
+     "title": "The Human Mirror 3: HAL9000",
+     "length": "1:16",
+     "en": "The Human Mirror 3: HAL9000"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "The Human Mirror 3: HAL9000",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video installation, QLED screens, VVVV, Llama 3.2 Vision",
+    "size": "500×180cm",
+    "text": "Like HAL 9000, the computer of A Space Odyssey, the AI in The Human Mirror 3: HAL9000 is “a cool-headed computer that makes no mistakes”. By probabilistic inference from the way visitors look, it talks about the subjects they are most likely searching for.",
+    "shows": [
+     "Solo exhibition “Humans with AI”, Kyobo Art Space, Seoul (2025.2.21–3.31)"
+    ],
+    "from": "Artist’s book, 2025"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "작품집, 2025"
+  },
+  {
+   "id": "w57",
+   "group": "mirror",
+   "title": "Reflected figure 1–3",
+   "sub": "",
+   "by": "",
+   "year": "2025",
+   "medium": "Pigment print",
+   "size": "30×40cm each",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/w57-1.webp",
+     "w": 1467,
+     "h": 1001,
+     "cap": "Reflected figure 1",
+     "en": "Reflected figure 1"
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Reflected figure 1–3",
+    "sub": "",
+    "by": "",
+    "medium": "Pigment print",
+    "size": "30×40cm each",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w51",
+   "group": "mirror",
+   "title": "인간의 거울 2: Alice beta",
+   "sub": "",
+   "by": "",
+   "year": "2025",
+   "medium": "Real-time generated video installation, QLED screens, wood, VVVV, Gemma 3",
+   "size": "240×400×160cm",
+   "shows": [
+    "《AI와 함께하는 마음돌봄 체험》, 동국대 종학연구소(2025.11)"
+   ],
+   "text": "",
+   "images": [],
+   "videos": [],
+   "open": [
+    "size"
+   ],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "The Human Mirror 2: Alice beta",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video installation, QLED screens, wood, VVVV, Gemma 3",
+    "size": "240×400×160cm",
+    "text": "",
+    "shows": [
+     "“Mind Care with AI”, Jonghak Research Institute, Dongguk University (2025.11)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "title",
+    "shows"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w55",
+   "group": "mirror",
+   "title": "인간의 거울 4: 윌리엄",
+   "sub": "The Human Mirror 4: William",
+   "by": "",
+   "year": "2025",
+   "medium": "Real-time generated video installation, LCD screens, VVVV, Gemma 3",
+   "size": "350×180cm",
+   "shows": [
+    "《Cre-maker: 기계와 함께 어떻게 살 것인가》, 동남아트센터 창원(2025.11.1–11.23)"
+   ],
+   "text": "〈인간의 거울 4: 윌리엄〉(2025)은 창원국가산업단지 50주년을 기념하는 아카이브 전시의 맥락 안에서, 19세기 산업혁명의 폐해를 비판하며 ‘예술과 노동의 일치’를 꿈꿨던 윌리엄 모리스(William Morris)의 생각을 로컬 LLM의 페르소나에 적용함으로써 현대 산업 사회의 노동 소외와 기계와의 공존 가능성을 재조명하고자 하였다.",
+   "images": [],
+   "videos": [],
+   "open": [
+    "size"
+   ],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "The Human Mirror 4: William",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video installation, LCD screens, VVVV, Gemma 3",
+    "size": "350×180cm",
+    "text": "Made for an archive exhibition marking the 50th anniversary of the Changwon National Industrial Complex, The Human Mirror 4: William (2025) gives a local LLM a persona drawn from William Morris, who criticized the harms of the Industrial Revolution and dreamed of “the unity of art and labor”. It looks again at the alienation of labor in today’s industrial society and at the possibility of living alongside machines.",
+    "shows": [
+     "“Cre-maker: How to Live with Machine”, Dongnam Art Center, Changwon (2025.11.1–11.23)"
+    ],
+    "from": "Artist paper “AI Art and the Transposition of Subjectivity in Observation and Expression”, 2025"
+   },
+   "draft": [
+    "shows",
+    "text"
+   ],
+   "from": "작가 글 「AI 예술, 관찰과 표현의 주체 전도」, 2025"
+  },
+  {
+   "id": "w56",
+   "group": "mirror",
+   "title": "인간의 거울 4 beta: 윌리엄",
+   "sub": "The Human Mirror 4: William beta",
+   "by": "",
+   "year": "2025",
+   "medium": "Real-time generated video installation, LCD screens, VVVV, Gemma 3",
+   "size": "120×550cm",
+   "shows": [
+    "2025 KOSMA 가을 국제초대전 《Digital Craftsmanship》, 성균갤러리(2025.12)"
+   ],
+   "text": "〈인간의 거울 4: 윌리엄 beta〉는 “인공지능이 인간을 어떻게 바라보는가?”라는 호기심에서 출발하였다. 구글의 Gemma 3에 윌리엄 모리스의 소설 『에코토피아 뉴스(News from Nowhere)』의 주인공인 ‘윌리엄 게스트(William Guest)’의 페르소나를 부여했다. 이 가상 인격은 19세기 사회주의적 이상주의자의 시선으로 2025년의 관객을 바라본다. 그는 관객의 피로한 얼굴에서 자본주의적 노동의 고통을 찾아내거나, 관객의 의상에서 유토피아적 삶의 가능성을 유추하려 애쓴다.\n\n이 엉뚱한 AI의 오독과 해석은 관객이 타자화된 인공지능의 시선으로 자신을 낯설게 바라보는 재귀적 시선을 가지게 한다. 이는 인간 중심적인 AI 데이터의 편향성을 드러내는 동시에, 기계와 인간이 서로를 바라보며 새로운 관계를 형성하는 포스트휴먼적 경험이 된다.",
+   "images": [
+    {
+     "src": "img/t/W56.webp",
+     "w": 320,
+     "h": 269,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [
+    "size"
+   ],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "The Human Mirror 4: William beta",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video installation, LCD screens, VVVV, Gemma 3",
+    "size": "120×550cm",
+    "text": "The Human Mirror 4: William beta began with a curiosity: how does artificial intelligence look at human beings? Google’s Gemma 3 was given the persona of William Guest, the hero of William Morris’s novel News from Nowhere. This virtual character looks at the visitors of 2025 through the eyes of a 19th-century socialist idealist. He finds the pain of capitalist labor in their tired faces, or tries hard to read the possibility of a utopian life in their clothes.\n\nThe AI’s odd misreadings lead visitors to look at themselves as strangers, through the gaze of an artificial other. The work reveals the human-centered bias of AI data, and becomes a posthuman experience in which machines and humans look at each other and form a new relationship.",
+    "shows": [
+     "2025 KOSMA Fall International Invitational Exhibition “Digital Craftsmanship”, Sungkyun Gallery (2025.12)"
+    ],
+    "from": "Artist paper “AI Art and the Transposition of Subjectivity in Observation and Expression”, 2025"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "작가 글 「AI 예술, 관찰과 표현의 주체 전도」, 2025"
+  },
+  {
+   "id": "w59",
+   "group": "rereflection",
+   "title": "Re-reflection",
+   "sub": "",
+   "by": "",
+   "year": "2026",
+   "medium": "Real-time generated video installation, hexagonal screen mirror, Gemma 3, Qwen 3 TTS, VVVV",
+   "size": "220×300×210cm",
+   "shows": [
+    "개인전 《Re-reflection: The Gaze Room》, Discourse on Art(2026.2.11–3.7)"
+   ],
+   "text": "백설공주의 계모 그림하일드 여왕은 마법 거울에게 끊임없이 “누가 세상에서 가장 예쁘지?”라고 물으며 자신의 불안을 해소하려 한다. 그러나 그 불안은 그녀에게 내재한 것으로 마법의 거울이 해소해 줄 수 있는 것이 아니다. 오늘날 현대인은 생성형 AI와 알고리즘에 질문을 던지며 정답을 구하지만, 돌아오는 것은 안정이 아닌 끝없는 질문과 대답의 반복 그리고 더욱 복잡해져가는 불안이다.\n\n관객은 사방이 AI 거울로 둘러싸인 ‘거울의 방’에 갇혀 자신의 디지털 자아가 무한히 복제되고 해체되는 ‘Re-reflection’을 체험한다. 이것은 LLM에 자신의 불안을 투사하여 끝없이 질문을 던지고 해답을 구하고 있는 현대인의 모습을 보여준다.",
+   "images": [
+    {
+     "src": "img/t/W59.webp",
+     "w": 418,
+     "h": 234,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/cUS-e20yamE",
+     "title": "Re-reflection, 2026",
+     "length": "1:13",
+     "en": "Re-reflection, 2026"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Re-reflection",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video installation, hexagonal screen mirror, Gemma 3, Qwen 3 TTS, VVVV",
+    "size": "220×300×210cm",
+    "text": "Queen Grimhilde, Snow White’s stepmother, tries to ease her anxiety by asking her magic mirror again and again, “Who is the fairest of them all?” But the anxiety is her own, and no magic mirror can take it away. People today put questions to generative AI and algorithms in search of the right answer. What comes back is not calm but an endless exchange of questions and answers, and an anxiety that only grows more complicated.\n\nEnclosed in a “room of mirrors” with AI on every side, visitors experience a Re-reflection in which their digital selves are endlessly copied and taken apart. It is a picture of people today, who project their anxiety onto an LLM, asking without end and looking for an answer.",
+    "shows": [
+     "Solo exhibition “Re-reflection: The Gaze Room”, Discourse on Art, Seoul (2026.2.11–3.7)"
+    ],
+    "from": "Work descriptions, “Re-reflection: The Gaze Room”, 2026"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "《Re-reflection: The Gaze Room》 작품 설명, 2026"
+  },
+  {
+   "id": "w62",
+   "group": "rereflection",
+   "title": "큰 십이면체 안의 레이트레이싱 2",
+   "sub": "Ray Tracing in Great Dodecahedron 2",
+   "by": "",
+   "year": "2026",
+   "medium": "Pigment print",
+   "size": "15×15cm",
+   "shows": [
+    "2026 KOSMA 봄 국제초대전 《Playful Interaction》, 성균관대 국제관(2026.5.22–23)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/w62-1.webp",
+     "w": 1400,
+     "h": 1400,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Ray Tracing in Great Dodecahedron 2",
+    "sub": "",
+    "by": "",
+    "medium": "Pigment print",
+    "size": "15×15cm",
+    "text": "",
+    "shows": [
+     "2026 KOSMA Spring International Invitational Exhibition “Playful Interaction”, International Hall, Sungkyunkwan University (2026.5.22–23)"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w58",
+   "group": "rereflection",
+   "title": "Triptych Mirror: Contact",
+   "sub": "",
+   "by": "",
+   "year": "2026",
+   "medium": "Real-time generated video installation, 3 LCD screens, Gemma 3, Qwen 3 TTS, VVVV",
+   "size": "110×58cm",
+   "shows": [
+    "개인전 《Re-reflection: The Gaze Room》, Discourse on Art(2026.2.11–3.7)"
+   ],
+   "text": "〈Triptych Mirror: Contact〉는 세 개의 화면을 통해 인간이 온전히 파악할 수 없는 ‘블랙박스’인 생성형 AI와 대면하는 ‘조우’의 장이다. 여기서 관찰과 표현의 주체는 전도된다. 관객은 작품을 감상하는 주체에서 인공지능에 의해 분석되는 대상으로 치환된다.\n\n영화 〈어비스〉와 〈콘택트〉의 인간을 모사하는 외계인 모티프처럼, AI는 인간의 데이터를 학습하여 가장 인간 중심적인 반응을 보이는 포스트휴먼적 존재로 관객 앞에 선다. 이 거울은 인간의 불안과 욕망을 재귀적으로 투영하며, 정서적 친밀감과 기괴한 이질감이라는 양가적 감정을 동시에 불러일으킨다.",
+   "images": [
+    {
+     "src": "img/t/W58.webp",
+     "w": 386,
+     "h": 207,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Triptych Mirror: Contact",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video installation, 3 LCD screens, Gemma 3, Qwen 3 TTS, VVVV",
+    "size": "110×58cm",
+    "text": "Triptych Mirror: Contact is a place of encounter: across three screens, visitors come face to face with generative AI, a “black box” that humans cannot fully grasp. Here the subject of observation and expression is reversed. The visitor changes from someone who views the work into an object analyzed by artificial intelligence.\n\nLike the aliens who imitate humans in the films The Abyss and Contact, the AI stands before the visitor as a posthuman being that has learned from human data and gives the most human-centered of responses. This mirror reflects human anxiety and desire back on themselves, and calls up two feelings at once: emotional intimacy and an uncanny strangeness.",
+    "shows": [
+     "Solo exhibition “Re-reflection: The Gaze Room”, Discourse on Art, Seoul (2026.2.11–3.7)"
+    ],
+    "from": "Work descriptions, “Re-reflection: The Gaze Room”, 2026"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "《Re-reflection: The Gaze Room》 작품 설명, 2026"
+  },
+  {
+   "id": "w60",
+   "group": "rereflection",
+   "title": "Ray tracing",
+   "sub": "",
+   "by": "",
+   "year": "2026",
+   "medium": "Video installation",
+   "size": "120×200cm, 16′23″ loop",
+   "shows": [
+    "개인전 《Re-reflection: The Gaze Room》, Discourse on Art(2026.2.11–3.7)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W60.webp",
+     "w": 147,
+     "h": 276,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Ray tracing",
+    "sub": "",
+    "by": "",
+    "medium": "Video installation",
+    "size": "120×200cm, 16′23″ loop",
+    "text": "",
+    "shows": [
+     "Solo exhibition “Re-reflection: The Gaze Room”, Discourse on Art, Seoul (2026.2.11–3.7)"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w61",
+   "group": "rereflection",
+   "title": "Ray tracing 프린트 9점",
+   "sub": "Diamond, Great Dodecahedron, Great Hexagonal Pillar, Octahedron, Dodecahedron, Small Stellated Dodecahedron, Stella Octangula, Stellated Cube, Tetrahedron",
+   "by": "",
+   "year": "2026",
+   "medium": "Pigment print (9점)",
+   "size": "15×15cm each",
+   "shows": [
+    "개인전 《Re-reflection: The Gaze Room》, Discourse on Art(2026.2.11–3.7)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W61.webp",
+     "w": 338,
+     "h": 290,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Ray tracing, nine prints",
+    "sub": "Diamond, Great Dodecahedron, Great Hexagonal Pillar, Octahedron, Dodecahedron, Small Stellated Dodecahedron, Stella Octangula, Stellated Cube, Tetrahedron",
+    "by": "",
+    "medium": "Pigment print (9 pieces)",
+    "size": "15×15cm each",
+    "text": "",
+    "shows": [
+     "Solo exhibition “Re-reflection: The Gaze Room”, Discourse on Art, Seoul (2026.2.11–3.7)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "title"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w70",
+   "group": "rereflection",
+   "title": "정십이면체에서의 레이 트레이싱",
+   "sub": "Ray tracing in Dodecahedron",
+   "by": "",
+   "year": "2026",
+   "medium": "물을 채운 유리 정십이면체, 녹색 레이저 광학 설치, pigment print 4점",
+   "size": "유리 23.3×24.5×21.5cm, 좌대 포함 28.5×28.5×47.7cm",
+   "shows": [
+    "송은미술대상 25주년 기념 《송은 × 언박싱 프로젝트: 생성적 형상들》, 송은(2026.8.19–10.10)"
+   ],
+   "text": "물이 채워진 정십이면체(Dodecahedron) 유리 구조 내부로 그린 레이저 빔(Green Laser)을 투사하여, 그 안에서 발생하는 전반사(Total Internal Reflection)의 궤적을 시각화한 설치 작업이다.\n\n빛(레이저)은 투명한 유리 구조의 경계를 벗어나지 못한 채 내부에서 끝없이 꺾이고 굴절되며 복잡한 빛의 그물을 형성한다. 이는 현대 사회에서 사용자를 언제나 감시하고 데이터화하는 인공지능의 ‘알고리즘적 시선’을 은유한다. 인간은 결코 그 빈틈없는 시선의 공간에서 벗어나지 못한다.\n\n그러나 이 작품이 궁극적으로 묘사하고자 하는 것은 감시당하는 인간의 피로가 아니다. 역설적이게도 사용자는 그 시선에서 벗어날 의지를 상실한 채, 오히려 타자화된 기계의 시선에 의지하여 자신의 의사를 결정하고 삶의 방향을 위탁한다. 빛이 정십이면체 내부를 가득 채우며 만들어내는 매혹적이고 추상적인 기하학적 형태는, AI의 응시에 포섭되어 기꺼이 안도감을 느끼는 현대인의 모순된 내면 풍경을 추상적으로 시각화한 것이다.",
+   "images": [
+    {
+     "src": "img/t/W70.webp",
+     "w": 640,
+     "h": 482,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Ray tracing in Dodecahedron",
+    "sub": "",
+    "by": "",
+    "medium": "Glass dodecahedron filled with water, green laser optical installation, 4 pigment prints",
+    "size": "Glass 23.3×24.5×21.5cm, with pedestal 28.5×28.5×47.7cm",
+    "text": "An installation that sends a green laser beam into a glass dodecahedron filled with water and makes visible the path of total internal reflection inside it.\n\nUnable to leave the transparent glass, the light bends and refracts without end and forms a complex net. It is a metaphor for the “algorithmic gaze” of artificial intelligence, which constantly watches its users and turns them into data. No one ever escapes the space of that seamless gaze.\n\nYet what the work finally sets out to describe is not the fatigue of being watched. Paradoxically, users lose the will to escape the gaze and come to lean on it, letting the machine decide for them and entrusting it with the direction of their lives. The alluring, abstract geometry of light filling the dodecahedron pictures the contradictory inner landscape of people today, who are taken in by the gaze of AI and gladly feel relieved.",
+    "shows": [
+     "“SONGEUN × Unboxing Project: Generative Forms”, SONGEUN, Seoul (2026.8.19–10.10), 25th anniversary of the SONGEUN Art Award"
+    ],
+    "from": "Proposal for the 25th anniversary exhibition of the SONGEUN Art Award, 2026"
+   },
+   "draft": [
+    "medium",
+    "size",
+    "text"
+   ],
+   "from": "송은미술대상 25주년 기념전 출품 기획서, 2026"
+  },
+  {
+   "id": "w45",
+   "group": "flowing",
+   "title": "흐르는 방",
+   "sub": "Flowing Room",
+   "by": "",
+   "year": "2024",
+   "medium": "Single channel video (AI 생성 영상)",
+   "size": "1′00″",
+   "shows": [
+    "2024 KOSMA 봄 국제초대전 《Good Morning Mx. AI》, 서울로 미디어캔버스"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W45.webp",
+     "w": 640,
+     "h": 171,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/1j4JvlWi0rQ",
+     "title": "Flowing Room, 2024",
+     "length": "1:03",
+     "en": "Flowing Room, 2024"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Flowing Room",
+    "sub": "",
+    "by": "",
+    "medium": "Single channel video (AI-generated)",
+    "size": "1′00″",
+    "text": "",
+    "shows": [
+     "2024 KOSMA Spring International Invitational Exhibition “Homo Promptus: Good Morning Mx. AI”, Seoullo Media Canvas"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "medium"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w53",
+   "group": "flowing",
+   "title": "Flowing Room 2",
+   "sub": "流动之室 2",
+   "by": "",
+   "year": "2025",
+   "medium": "Single channel video (AI 생성 애니메이션)",
+   "size": "1′03″",
+   "shows": [
+    "광동과기대학 한중교류전(2025.5)"
+   ],
+   "text": "〈Flowing Room 2〉는 작가의 방을 무대로 AI가 생성한 초현실주의 애니메이션으로, 이른 아침부터 깊은 밤까지 시간의 흐름과 감정의 변화를 따라가는 여정을 그린다. 앨리스, 토끼, 로빈슨 크루소 같은 상상 속 인물들이 이곳에 함께 머물고, 일상의 공간은 그들과 함께 환상과 표류와 치유가 뒤섞인 장소로 조금씩 바뀌어 간다.",
+   "images": [
+    {
+     "src": "img/t/W53.webp",
+     "w": 386,
+     "h": 102,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Flowing Room 2",
+    "sub": "",
+    "by": "",
+    "medium": "Single channel video (AI-generated animation)",
+    "size": "1′03″",
+    "text": "Flowing Room 2 is a surrealist animation generated by AI and set in the artist’s room. It follows a journey through the passing of time and the changing of feelings, from early morning to deep night. Imagined figures such as Alice, the rabbit and Robinson Crusoe stay here together, and in their company the everyday space gradually turns into a place where fantasy, drifting and healing are woven together.",
+    "shows": [
+     "Korea–China exchange exhibition, Guangdong University of Science and Technology (2025.5)"
+    ],
+    "from": "Exhibition catalog, Guangdong University of Science and Technology, 2025 (in Chinese)"
+   },
+   "draft": [
+    "medium",
+    "shows",
+    "text",
+    "text_ko"
+   ],
+   "from": "광동과기대학 한중교류전 도록, 2025 (중국어 소개)"
+  },
+  {
+   "id": "w47",
+   "group": "scape",
+   "title": "Scape Lapse",
+   "sub": "",
+   "by": "",
+   "year": "2024",
+   "medium": "Single channel video, AnimateDiff",
+   "size": "1′15″",
+   "shows": [
+    "2024 KOSMA 가을 국제초대전 《빨리감기: Skip》"
+   ],
+   "text": "도시 속 산의 고생대~2100년 변화를 AI 영상으로 표현.",
+   "images": [
+    {
+     "src": "img/t/W47.webp",
+     "w": 332,
+     "h": 265,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/ZAyKH4SG4J4",
+     "title": "Scape Lapse 2024",
+     "length": "1:21",
+     "en": "Scape Lapse 2024"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Scape Lapse",
+    "sub": "",
+    "by": "",
+    "medium": "Single channel video, AnimateDiff",
+    "size": "1′15″",
+    "text": "An AI video of a mountain in the middle of a city, changing from the Paleozoic era to the year 2100.",
+    "shows": [
+     "2024 KOSMA Fall International Invitational Exhibition “Fast Forward: Skip”"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "text"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w48",
+   "group": "scape",
+   "title": "Scape Lapse 2",
+   "sub": "",
+   "by": "",
+   "year": "2025",
+   "medium": "Single channel video, sound, AnimateDiff, ComfyUI",
+   "size": "1′03″",
+   "shows": [
+    "2025 KOSMA 봄 협력전, 서울로미디어캔버스(2025.3.21–6.19)"
+   ],
+   "text": "〈Scape Lapse 2〉는 도시 중심의 산을 배경으로 고생대부터 2100년 미래까지의 변화를 시각적으로 탐험하는 애니메이션 작품이다. 시대별 건축, 생태계, 기후, 교통수단의 변화를 서서히 겹치는 시공간적 흐름으로 표현하며, 자연과 도시의 공존, 문명의 진보를 담아낸다. AI 기반 영상 기법을 활용해 시간의 축적과 공간의 변형을 실험하며, 과거와 미래가 연결된 유기적인 풍경의 진화를 보여준다.",
+   "images": [
+    {
+     "src": "img/t/W48.webp",
+     "w": 622,
+     "h": 153,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Scape Lapse 2",
+    "sub": "",
+    "by": "",
+    "medium": "Single channel video, sound, AnimateDiff, ComfyUI",
+    "size": "1′03″",
+    "text": "Scape Lapse 2 is an animation that explores, against a mountain in the middle of a city, the changes from the Paleozoic era to the year 2100. Architecture, ecosystems, climate and transport change from age to age in a slowly overlapping flow of time and space, holding together the coexistence of nature and city and the progress of civilization. Using AI-based video techniques, it experiments with the accumulation of time and the transformation of space, and shows the evolution of an organic landscape that joins past and future.",
+    "shows": [
+     "KOSMA Cooperation Exhibition, Seoullo Media Canvas (2025.3.21–6.19)"
+    ],
+    "from": "Exhibition booklet, Seoullo Media Canvas, 2025"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "서울로미디어캔버스 2025년 1회 전시 책자"
+  },
+  {
+   "id": "w42",
+   "group": "layered",
+   "title": "Drift-Detect-Narrative: Layered Room Beta – Drift / Detect",
+   "sub": "",
+   "by": "",
+   "year": "2022",
+   "medium": "Real-time generated video, 2160p, Unity, Maya, Image Captioning AI, GPT-3",
+   "size": "",
+   "shows": [
+    "개인전 《Room Room Room》, 스페이스9(2022), ARKO 예술과 기술 융합 지원"
+   ],
+   "text": "가상 방을 탐험한 AI 봇의 이야기가 전시장 나무 프레임을 따라 투사.",
+   "images": [
+    {
+     "src": "img/w42-1.webp",
+     "w": 1800,
+     "h": 1199,
+     "cap": "《Room Room Room》, 스페이스9, 2022",
+     "en": "“Room Room Room”, Space9, Seoul, 2022"
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/x7xssQcFxC0",
+     "title": "RoomRoomRoom, 김원화 개인전, 2022",
+     "length": "2:30",
+     "en": "RoomRoomRoom, solo exhibition by Kim Wonhwa, 2022"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Drift-Detect-Narrative: Layered Room Beta – Drift / Detect",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video, 2160p, Unity, Maya, Image Captioning AI, GPT-3",
+    "size": "",
+    "text": "Stories told by an AI bot exploring a virtual room are projected along wooden frames in the gallery.",
+    "shows": [
+     "Solo exhibition “Room Room Room”, Space9, Seoul (2022), supported by ARKO Art & Tech"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "text"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w41",
+   "group": "layered",
+   "title": "Layered Room 01, 02, 04",
+   "sub": "",
+   "by": "",
+   "year": "2021",
+   "medium": "Pigment print",
+   "size": "100×100cm each",
+   "shows": [
+    "개인전 《Layered Room》, 라온숨(2021)",
+    "《특색: 타인의 영역》, 111CM 수원(2022.4–6), 01번 출품"
+   ],
+   "text": "〈레이어드 룸〉(2021)에서는 현재 어머니의 서재이자 과거 나의 공부방이었던 기억을 반영하여 책의 옆면 질감을 그랜드 캐년과 같이 퇴적층의 협곡으로 표현하였다.",
+   "images": [
+    {
+     "src": "img/w41-2.webp",
+     "w": 1600,
+     "h": 1600,
+     "cap": "Layered Room 04",
+     "en": "Layered Room 04"
+    },
+    {
+     "src": "img/w41-1.webp",
+     "w": 1200,
+     "h": 1200,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/ntdS_n6dwvs",
+     "title": "Layered Room",
+     "length": "5:45",
+     "en": "Layered Room"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Layered Room 01, 02, 04",
+    "sub": "",
+    "by": "",
+    "medium": "Pigment print",
+    "size": "100×100cm each",
+    "text": "Reflecting the memory of a room that is now my mother’s study and was once my own, Layered Room (2021) turns the texture of the edges of books into a canyon of sedimentary strata, like the Grand Canyon.",
+    "shows": [
+     "Solo exhibition “Layered Room”, Art Space Raonsum, Namyangju (2021)",
+     "“Others’ Territory”, 111CM, Suwon (2022.4–6), no. 01 shown"
+    ],
+    "from": "Doctoral dissertation, 2024"
+   },
+   "draft": [
+    "shows",
+    "text"
+   ],
+   "from": "박사학위논문, 2024"
+  },
+  {
+   "id": "w43",
+   "group": "layered",
+   "title": "The story of Alice",
+   "sub": "",
+   "by": "",
+   "year": "2022",
+   "medium": "Real-time generated text & speech, projection mapping, VVVV, GPT-3, Clova TTS",
+   "size": "",
+   "shows": [
+    "《Room Room Room》(2022)"
+   ],
+   "text": "생성 텍스트와 음성을 공간에 매핑.",
+   "images": [],
+   "videos": [
+    {
+     "url": "https://youtu.be/x7xssQcFxC0",
+     "title": "RoomRoomRoom, 김원화 개인전, 2022",
+     "length": "2:30",
+     "en": "RoomRoomRoom, solo exhibition by Kim Wonhwa, 2022"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "The story of Alice",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated text & speech, projection mapping, VVVV, GPT-3, Clova TTS",
+    "size": "",
+    "text": "Generated text and speech are mapped onto the space.",
+    "shows": [
+     "“Room Room Room” (2022)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "text"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w44",
+   "group": "layered",
+   "title": "The story of Hee-song",
+   "sub": "",
+   "by": "",
+   "year": "2022",
+   "medium": "Real-time generated text & speech, projection mapping, VVVV, GPT-3, Clova TTS",
+   "size": "",
+   "shows": [
+    "《Room Room Room》(2022)"
+   ],
+   "text": "",
+   "images": [],
+   "videos": [
+    {
+     "url": "https://youtu.be/x7xssQcFxC0",
+     "title": "RoomRoomRoom, 김원화 개인전, 2022",
+     "length": "2:30",
+     "en": "RoomRoomRoom, solo exhibition by Kim Wonhwa, 2022"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "The story of Hee-song",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated text & speech, projection mapping, VVVV, GPT-3, Clova TTS",
+    "size": "",
+    "text": "",
+    "shows": [
+     "“Room Room Room” (2022)"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w39",
+   "group": "layered",
+   "title": "Drift-Detect-Narrative: Layered Room",
+   "sub": "",
+   "by": "",
+   "year": "2021",
+   "medium": "Real-time generated video, 2160p, Unity, Maya, DenseCap, GPT-2",
+   "size": "",
+   "shows": [
+    "개인전 《Layered Room》, 라온숨(2021), ARKO Art & Tech",
+    "《특색: 타인의 영역》, 111CM 수원(2022.4–6)"
+   ],
+   "text": "〈레이어드 룸〉에서는 결혼 전 부모님과 함께 살던 작가의 방을 거대한 협곡으로 확장하여 탐험의 가상공간으로 구성하였다. 이 방은 부모님과 함께 살던 시절 작가의 방인 동시에 어머니의 서재였다. 작가가 떠난 이후 이 방은 어머니의 옷과 가구 등 여러 가지 물건들이 겹겹이 쌓여가는 방이 되었다. 작가 개인과 가족의 역사가 물건들로 겹겹이 쌓인 지층이 된 것이다.",
+   "images": [
+    {
+     "src": "img/t/W39.webp",
+     "w": 376,
+     "h": 173,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/ntdS_n6dwvs",
+     "title": "Layered Room",
+     "length": "5:45",
+     "en": "Layered Room"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Drift-Detect-Narrative: Layered Room",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video, 2160p, Unity, Maya, DenseCap, GPT-2",
+    "size": "",
+    "text": "Layered Room takes the room where the artist lived with his parents before marriage and extends it into a vast canyon, a virtual space to explore. In those days it was at once the artist’s room and his mother’s study. After he left, his mother’s clothes, furniture and many other things piled up there, layer upon layer. The history of the artist and his family became strata made of objects.",
+    "shows": [
+     "Solo exhibition “Layered Room”, Art Space Raonsum, Namyangju (2021), ARKO Art & Tech",
+     "“Others’ Territory”, 111CM, Suwon (2022.4–6)"
+    ],
+    "from": "Doctoral dissertation, 2024"
+   },
+   "draft": [
+    "shows",
+    "text"
+   ],
+   "from": "박사학위논문, 2024"
+  },
+  {
+   "id": "w40",
+   "group": "layered",
+   "title": "The story of three people: Alice, Robinson, Hee-song",
+   "sub": "",
+   "by": "",
+   "year": "2021",
+   "medium": "Real-time generated video, 2160p, Unity, GPT-2",
+   "size": "",
+   "shows": [
+    "개인전 《Layered Room》, 라온숨(2021)",
+    "《특색: 타인의 영역》, 111CM 수원(2022.4–6)"
+   ],
+   "text": "이 하나의 방은 여러 점유자에 의해 사용되었다는 점에 착안하여 3인의 관점, 이상한 세계에 빠져든 소녀(앨리스), 표류자(로빈슨 크루소), 현재 공간을 사용하는 사람(희송, 어머니 에세이의 주인공)에서 이야기를 생성한다. 이것은 같은 형태의 공간에 대해 체험 주체마다 다른 경험을 하며 다양한 관계들이 형성될 수 있음을 보여준다.",
+   "images": [],
+   "videos": [
+    {
+     "url": "https://youtu.be/ntdS_n6dwvs",
+     "title": "Layered Room",
+     "length": "5:45",
+     "en": "Layered Room"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "The story of three people: Alice, Robinson, Hee-song",
+    "sub": "",
+    "by": "",
+    "medium": "Real-time generated video, 2160p, Unity, GPT-2",
+    "size": "",
+    "text": "Starting from the fact that several people have occupied this one room, the work generates stories from three points of view: a girl who has fallen into a strange world (Alice), a castaway (Robinson Crusoe), and the person who uses the room now (Hee-song, the heroine of his mother’s essays). It shows that each subject experiences the same space differently, and that many kinds of relationships can form there.",
+    "shows": [
+     "Solo exhibition “Layered Room”, Art Space Raonsum, Namyangju (2021)",
+     "“Others’ Territory”, 111CM, Suwon (2022.4–6)"
+    ],
+    "from": "Doctoral dissertation, 2024"
+   },
+   "draft": [
+    "shows",
+    "text"
+   ],
+   "from": "박사학위논문, 2024"
+  },
+  {
+   "id": "w37",
+   "group": "drift",
+   "title": "Drift-Detect-Narrative: Sewoon",
+   "sub": "표류-발견-이야기: 세운",
+   "by": "",
+   "year": "2021",
+   "medium": "3 channel video, recorded real-time generated video, 2160p, Unity, Maya, DenseCap, GPT-2",
+   "size": "60min",
+   "shows": [
+    "Ground X, SeMA 2021 신진미술인 지원"
+   ],
+   "text": "인간이 적응하기 어려운 화성에 탐사 로봇을 사전에 보내 조사하듯이 미지의 VR 공간은 인간의 탐색을 위축시키고 안정화된 경로로만 유도한다. 이것을 깨뜨리기 위해서 체험의 주체를 인공지능 봇(bot)으로 치환하고 관객은 확장된 탐색을 화면 밖에서 관찰할 수 있다. 이러한 포스트휴먼적 체험은 인공지능의 대두 이후의 기계와 인간 사이의 아이러니를 드러낸다.\n\n인공지능 봇의 탐색 과정은 마치 산을 오르는 사람이 얼굴과 유사한 바위를 발견하고 바위에 관한 전설을 지어내는 과정과 유사하다. 일종의 형태적 유사성에 의한 인공지능의 판단 오류를 이용하여 공간의 여러 형태들을 특정 사물로 인식하고 라벨을 붙여 이것을 기반으로 새로운 문장으로 만들어내는 것이다.",
+   "images": [
+    {
+     "src": "img/t/W37.webp",
+     "w": 418,
+     "h": 234,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/MpbYsFUplqA",
+     "title": "Drift Detect Narrative: Sewoon",
+     "length": "2:17",
+     "en": "Drift Detect Narrative: Sewoon"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Drift-Detect-Narrative: Sewoon",
+    "sub": "",
+    "by": "",
+    "medium": "3 channel video, recorded real-time generated video, 2160p, Unity, Maya, DenseCap, GPT-2",
+    "size": "60min",
+    "text": "Just as exploration robots are sent ahead to Mars, where humans can hardly adapt, an unknown VR space makes human exploration shrink back and steers it onto safe paths. To break this, the subject of the experience is replaced by an AI bot, and visitors watch its extended exploration from outside the screen. This posthuman experience reveals the irony between machine and human since the rise of artificial intelligence.\n\nThe bot explores much as a climber who finds a rock that looks like a face makes up a legend about it. Using the AI’s errors of judgment, which come from resemblances of form, it recognizes the shapes of the space as particular things, labels them, and turns the labels into new sentences.",
+    "shows": [
+     "“Ground X” (2021), supported by SeMA Emerging Artists"
+    ],
+    "from": "Doctoral dissertation, 2024"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "박사학위논문, 2024"
+  },
+  {
+   "id": "w38",
+   "group": "drift",
+   "title": "Boundary Invaders",
+   "sub": "",
+   "by": "",
+   "year": "2021",
+   "medium": "영상 설치, 프로젝션 매핑, Unity",
+   "size": "930×720×490cm (가변), 15min loop",
+   "shows": [
+    "Ground X, 세르나 창고(2021)"
+   ],
+   "text": "〈Boundary Invaders〉는 세운상가 영일전자의 정체성과 관련이 되어있다. 세운상가는 80년대 아케이드 게임기를 복제 생산하던 곳이었다. 그때 주로 복제되던 게임 중 하나가 〈스페이스 인베이더〉와 〈가라가(복제작명: 갤러그)〉이다. 과거 세운상가가 전자산업으로 번영하던 시절의 기억이 현재에 날아와 부유하고 있는 모습이며 동시에 가상과 현실의 매개가 되는 가상 생물로 ‘Invader’가 등장한다.",
+   "images": [
+    {
+     "src": "img/t/W38.webp",
+     "w": 418,
+     "h": 234,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/bnjVca1sK2U",
+     "title": "Boundary Invaders",
+     "length": "1:53",
+     "en": "Boundary Invaders"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Boundary Invaders",
+    "sub": "",
+    "by": "",
+    "medium": "Video installation, projection mapping, Unity",
+    "size": "930×720×490cm (variable), 15min loop",
+    "text": "Boundary Invaders is tied to the identity of Youngil Electronics, a repair shop in Sewoon Sangga. In the 1980s Sewoon Sangga was where arcade machines were copied and produced, and Space Invaders and Galaga (copied as Gallag) were among the games copied most. The memory of its years of prosperity in electronics flies into the present and floats there, while the “Invader” appears as a virtual creature that mediates between the virtual and the real.",
+    "shows": [
+     "“Ground X”, Serna Warehouse (2021)"
+    ],
+    "from": "Artist talk, 2026"
+   },
+   "draft": [
+    "medium",
+    "shows",
+    "text"
+   ],
+   "from": "작가의 연구 발표, 2026"
+  },
+  {
+   "id": "w31",
+   "group": "splash",
+   "title": "방으로 첨벙 VR",
+   "sub": "Splash into the Room VR",
+   "by": "",
+   "year": "2019",
+   "medium": "Interactive VR, Vive",
+   "size": "",
+   "shows": [
+    "개인전 《Splash into The Room》, Art Space Grove(2019)"
+   ],
+   "text": "〈방으로 첨벙 VR〉은 언어유희와 가상현실 체험을 연결하여 관객의 최초의 체험이 작가의 주제의식과 연결되어있다. 이 작품에서는 입사지원서를 내고 떨어지는 것을 말하는 미끄러진다는 표현을 가지고 입사지원서 용지를 타고 미끄러지는 체험을 할 수 있는 스키장으로 작가의 방을 재구성하였다. 이러한 방식은 관객의 가상현실 환경에 대한 사전 적응 과정을 최소화하고 작가에 의해 유도된 체험에 의해 작가가 인식하는 상황에 대한 자조적인 태도를 직관적으로 전달한다.",
+   "images": [
+    {
+     "src": "img/w31-1.webp",
+     "w": 2000,
+     "h": 1125,
+     "cap": "",
+     "en": ""
+    },
+    {
+     "src": "img/w31-2.webp",
+     "w": 2000,
+     "h": 1125,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Splash into the Room VR",
+    "sub": "",
+    "by": "",
+    "medium": "Interactive VR, Vive",
+    "size": "",
+    "text": "Splash into the Room VR joins a play on words to a virtual reality experience, so that the visitor’s very first experience is tied to the artist’s theme. In Korean, to “slip” also means to be turned down for a job. Taking up this expression, the work rebuilds the artist’s room as a ski slope where visitors slide down on job application forms. This keeps the time needed to adapt to virtual reality short, and conveys at once the artist’s self-mocking attitude toward the situation.",
+    "shows": [
+     "Solo exhibition “Splash into The Room”, Art Space Grove, Seoul (2019)"
+    ],
+    "from": "Doctoral dissertation, 2024"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "박사학위논문, 2024"
+  },
+  {
+   "id": "w33",
+   "group": "splash",
+   "title": "Laundry Fall",
+   "sub": "",
+   "by": "",
+   "year": "2019–2020",
+   "medium": "Video installation",
+   "size": "102×360cm (가변), 4min loop",
+   "shows": [
+    "《방을 여행하는 방법(How to Travel a Room)》(2020)"
+   ],
+   "text": "방 안에 쌓인 택배·빨래가 폭포처럼 흐르는 영상.",
+   "images": [
+    {
+     "src": "img/w33-1.webp",
+     "w": 1400,
+     "h": 2507,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/427177061",
+     "title": "Laundry Fall, video installation, 2019-2020",
+     "length": "4:12",
+     "en": "Laundry Fall, video installation, 2019-2020"
+    }
+   ],
+   "open": [
+    "size"
+   ],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Laundry Fall",
+    "sub": "",
+    "by": "",
+    "medium": "Video installation",
+    "size": "102×360cm (variable), 4min loop",
+    "text": "Parcels and laundry piled up in a room pour down like a waterfall.",
+    "shows": [
+     "“How to Travel a Room” (2020)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "text"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w34",
+   "group": "splash",
+   "title": "Towel Fall",
+   "sub": "",
+   "by": "",
+   "year": "2019–2020",
+   "medium": "Video installation",
+   "size": "102×360cm (가변), 4min loop",
+   "shows": [
+    "《방을 여행하는 방법(How to Travel a Room)》(2020)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/w34-1.webp",
+     "w": 1400,
+     "h": 2507,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [
+    "size"
+   ],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Towel Fall",
+    "sub": "",
+    "by": "",
+    "medium": "Video installation",
+    "size": "102×360cm (variable), 4min loop",
+    "text": "",
+    "shows": [
+     "“How to Travel a Room” (2020)"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w35",
+   "group": "splash",
+   "title": "Box Fall",
+   "sub": "",
+   "by": "",
+   "year": "2019–2020",
+   "medium": "Video installation",
+   "size": "102×360cm, 8min loop",
+   "shows": [
+    "《방을 여행하는 방법(How to Travel a Room)》(2020)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/w35-1.webp",
+     "w": 1400,
+     "h": 2507,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [
+    "size"
+   ],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Box Fall",
+    "sub": "",
+    "by": "",
+    "medium": "Video installation",
+    "size": "102×360cm, 8min loop",
+    "text": "",
+    "shows": [
+     "“How to Travel a Room” (2020)"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w32",
+   "group": "splash",
+   "title": "방으로 첨벙",
+   "sub": "Splash into the Room, video",
+   "by": "",
+   "year": "2019",
+   "medium": "Single channel video, 1080p",
+   "size": "6′00″ loop",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/w32-1.webp",
+     "w": 1800,
+     "h": 1012,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/427174584",
+     "title": "방으로 첨벙(Splash Into the Room) video",
+     "length": "6:20",
+     "en": "Splash Into the Room, video"
+    },
+    {
+     "url": "https://youtu.be/v7n6oLSHFFo",
+     "title": "방으로 첨벙 Video(Splash into the Room Video)",
+     "length": "6:20",
+     "en": "Splash into the Room Video"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Splash into the Room, video",
+    "sub": "",
+    "by": "",
+    "medium": "Single channel video, 1080p",
+    "size": "6′00″ loop",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w27",
+   "group": "oneroom",
+   "title": "원룸 어드벤처: 세운 VR",
+   "sub": "One Room Adventure: Sewoon VR",
+   "by": "",
+   "year": "2018",
+   "medium": "Interactive VR, Unity, Maya",
+   "size": "",
+   "shows": [
+    "개인전 :b arts(2018)",
+    "2018 KOSMA 봄 《Open, Opener, Openist》, 성균갤러리(2018.4)",
+    "2017 예술경영지원센터 신진작가 지원"
+   ],
+   "text": "세운상가 영일전자 작업실을 아케이드 오락실에서 노래방으로 이어지는 놀이문화의 협곡으로 만들고 HMD VR을 기반으로 관객이 자유롭게 탐험할 수 있는 네비게이션 장치와 탐험 도구들을 제공하였다. 또한 공간 내부에 전자 수리점과 관련한 전자부품, 게임의 캐릭터 등을 변형한 가상 생명체들을 배치함으로써 관객의 상상력을 촉진하려고 하였다.",
+   "images": [
+    {
+     "src": "img/t/W27.webp",
+     "w": 398,
+     "h": 298,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/263741206",
+     "title": "Oneroom Adventure: Sewoon VR",
+     "length": "2:39",
+     "en": "Oneroom Adventure: Sewoon VR"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "One Room Adventure: Sewoon VR",
+    "sub": "",
+    "by": "",
+    "medium": "Interactive VR, Unity, Maya",
+    "size": "",
+    "text": "The workshop of Youngil Electronics in Sewoon Sangga becomes a canyon of play culture that runs from the arcade to the karaoke room, and HMD-based VR gives visitors navigation devices and tools to explore it freely. Virtual creatures transformed from the electronic parts of the repair shop and from game characters live inside the space, to spark the visitor’s imagination.",
+    "shows": [
+     "Solo exhibition “Oneroom Adventure: Sewoon”, :b arts, Seoul (2018)",
+     "2018 KOSMA International Exhibition “Open, Opener, Openist”, Sungkyun Gallery (2018.4)",
+     "Supported by Korea Arts Management Service, emerging artists, 2017"
+    ],
+    "from": "Doctoral dissertation, 2024"
+   },
+   "draft": [
+    "shows",
+    "text"
+   ],
+   "from": "박사학위논문, 2024"
+  },
+  {
+   "id": "w28",
+   "group": "oneroom",
+   "title": "One Room Adventure: Sewoon Video",
+   "sub": "",
+   "by": "",
+   "year": "2018",
+   "medium": "Single channel video, Unity, Maya",
+   "size": "",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W28.webp",
+     "w": 418,
+     "h": 234,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/312010040",
+     "title": "One Room Adventure: Sewoon movie, 2018",
+     "length": "6:40",
+     "en": "One Room Adventure: Sewoon movie, 2018"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "One Room Adventure: Sewoon Video",
+    "sub": "",
+    "by": "",
+    "medium": "Single channel video, Unity, Maya",
+    "size": "",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w29",
+   "group": "oneroom",
+   "title": "contur",
+   "sub": "",
+   "by": "",
+   "year": "2018",
+   "medium": "Digital ink-jet print",
+   "size": "100×100cm (3 pieces)",
+   "shows": [],
+   "text": "방의 내부 구조가 외부의 지형으로 확장되어가는 공간의 전환 과정을 〈원룸 어드벤처: 세운〉 시리즈(2018)에서는 지도의 색상과 표현 양식을 차용한 등고선 이미지로 표현하였다.",
+   "images": [
+    {
+     "src": "img/t/W29.webp",
+     "w": 418,
+     "h": 139,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "contur",
+    "sub": "",
+    "by": "",
+    "medium": "Digital ink-jet print",
+    "size": "100×100cm (3 pieces)",
+    "text": "In the One Room Adventure: Sewoon series (2018), the transition in which the inner structure of a room extends into an outer landscape is expressed as contour images that borrow the colors and conventions of maps.",
+    "shows": [],
+    "from": "Doctoral dissertation, 2024"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "박사학위논문, 2024"
+  },
+  {
+   "id": "w30",
+   "group": "oneroom",
+   "title": "island",
+   "sub": "",
+   "by": "",
+   "year": "2018",
+   "medium": "3D print, projection mapping",
+   "size": "30×30×100cm",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W30.webp",
+     "w": 298,
+     "h": 298,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "island",
+    "sub": "",
+    "by": "",
+    "medium": "3D print, projection mapping",
+    "size": "30×30×100cm",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w71",
+   "group": "oneroom",
+   "title": "아케이드의 만",
+   "sub": "",
+   "by": "",
+   "year": "2018",
+   "medium": "종이에 수채",
+   "size": "29.7×42cm",
+   "shows": [],
+   "text": "대만 여행의 기억과 영일전자에서의 경험은 통합되어 〈원룸 어드벤처: 세운〉에서 전자오락 문화의 만(bay)으로 표현되었다. 이 공간의 시작부는 작업 테이블의 평원으로부터 좌우에 선 고장난 노래방 기기의 협곡을 통과해 80년대 세운상가 전성기의 기억을 환기시키는 아케이드 게임기의 만으로 확장된다.",
+   "images": [],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Arcade Bay",
+    "sub": "",
+    "by": "",
+    "medium": "Watercolor on paper",
+    "size": "29.7×42cm",
+    "text": "Memories of a journey in Taiwan and the experience of Youngil Electronics came together in One Room Adventure: Sewoon as a bay of video game culture. The space begins on the plain of the workbench, passes through a canyon of broken karaoke machines standing on both sides, and opens out into a bay of arcade machines that recalls the heyday of Sewoon Sangga in the 1980s.",
+    "shows": [],
+    "from": "Doctoral dissertation, 2024"
+   },
+   "draft": [
+    "title",
+    "medium",
+    "text"
+   ],
+   "from": "박사학위논문, 2024"
+  },
+  {
+   "id": "w22",
+   "group": "catedral",
+   "title": "Invisible Hand",
+   "sub": "",
+   "by": "",
+   "year": "2015",
+   "medium": "Video installation, projector, fog machine, 1080p",
+   "size": "가변 크기",
+   "shows": [
+    "개인전 《Catedral MAX》, 더 미디엄/앨리스온(2015)"
+   ],
+   "text": "아담 스미스의 경제 체제는 수요와 공급의 자연스러운 조절로 유지된다. 그것은 종교적인 믿음처럼 보인다. 스테인드글라스의 빛은 신의 성스러운 손을 나타낸다. 프로젝터로 전시장에 인공의 빛을 비추어 가짜 신의 손을 만들어 낸다.",
+   "images": [
+    {
+     "src": "img/w22-1.webp",
+     "w": 1364,
+     "h": 880,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/147100924",
+     "title": "Invisible Hand",
+     "length": "0:29",
+     "en": "Invisible Hand"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Invisible Hand",
+    "sub": "",
+    "by": "",
+    "medium": "Video installation, projector, fog machine, 1080p",
+    "size": "Variable size",
+    "text": "Adam Smith’s economic system is maintained by the natural regulation of supply and demand. It seems like a religious belief. The light of stained glass represents God’s holy hand. Projectors cast artificial light into the gallery, creating a faked hand of God.",
+    "shows": [
+     "Solo exhibition “Catedral MAX”, The Medium: Aliceon, Seoul (2015)"
+    ],
+    "from": "Artist talk, 2026"
+   },
+   "draft": [
+    "text_ko"
+   ],
+   "from": "작가의 연구 발표, 2026"
+  },
+  {
+   "id": "w20",
+   "group": "catedral",
+   "title": "Catedral MAX Model",
+   "sub": "",
+   "by": "",
+   "year": "2015",
+   "medium": "Miniature model, acrylic sheet, 3D print, enamel color",
+   "size": "45.3×89.5×150cm",
+   "shows": [
+    "개인전 《Catedral MAX》, 더 미디엄/앨리스온(2015), SeMA 신진작가 지원"
+   ],
+   "text": "세계무역센터는 반대 세력에게 파괴되면서 자본주의의 성지가 되었다. 끝없이 열린 고딕 아치와 결합하면서 이 건물은 종교적인 성격을 띤다.",
+   "images": [
+    {
+     "src": "img/t/W20.webp",
+     "w": 194,
+     "h": 291,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Catedral MAX Model",
+    "sub": "",
+    "by": "",
+    "medium": "Miniature model, acrylic sheet, 3D print, enamel color",
+    "size": "45.3×89.5×150cm",
+    "text": "The World Trade Center became a sacred site of capitalism, destroyed by opposing forces. Combined with endless open Gothic arches, the building takes on a religious character.",
+    "shows": [
+     "Solo exhibition “Catedral MAX”, The Medium: Aliceon, Seoul (2015), supported by SeMA Emerging Artists"
+    ],
+    "from": "Artist talk, 2026"
+   },
+   "draft": [
+    "text_ko"
+   ],
+   "from": "작가의 연구 발표, 2026"
+  },
+  {
+   "id": "w21",
+   "group": "catedral",
+   "title": "Catedral MAX / Plan for Catedral MAX",
+   "sub": "Front, Side, Top",
+   "by": "",
+   "year": "2015",
+   "medium": "Pastel on paper / digital ink-jet print",
+   "size": "29.7×42cm each",
+   "shows": [
+    "개인전 《Catedral MAX》, 더 미디엄/앨리스온(2015)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W21.webp",
+     "w": 159,
+     "h": 224,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Catedral MAX / Plan for Catedral MAX",
+    "sub": "Front, Side, Top",
+    "by": "",
+    "medium": "Pastel on paper / digital ink-jet print",
+    "size": "29.7×42cm each",
+    "text": "",
+    "shows": [
+     "Solo exhibition “Catedral MAX”, The Medium: Aliceon, Seoul (2015)"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w23",
+   "group": "catedral",
+   "title": "Kodesh",
+   "sub": "",
+   "by": "",
+   "year": "2015",
+   "medium": "Kinetic sculpture, engine, steel, motor, oil, 3D print",
+   "size": "50.6×50.6×137cm",
+   "shows": [
+    "개인전 《Catedral MAX》, 더 미디엄/앨리스온(2015)"
+   ],
+   "text": "V형 2기통 엔진으로 만든 인공 심장이다. 붉은 기어 오일을 힘겹게 순환시킨다.",
+   "images": [
+    {
+     "src": "img/t/W23.webp",
+     "w": 195,
+     "h": 264,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/147101121",
+     "title": "Kodesh",
+     "length": "0:36",
+     "en": "Kodesh"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Kodesh",
+    "sub": "",
+    "by": "",
+    "medium": "Kinetic sculpture, engine, steel, motor, oil, 3D print",
+    "size": "50.6×50.6×137cm",
+    "text": "An artificial heart made with a V-twin engine. It struggles to circulate red gear oil.",
+    "shows": [
+     "Solo exhibition “Catedral MAX”, The Medium: Aliceon, Seoul (2015)"
+    ],
+    "from": "Artist talk, 2026"
+   },
+   "draft": [
+    "text_ko"
+   ],
+   "from": "작가의 연구 발표, 2026"
+  },
+  {
+   "id": "w24",
+   "group": "catedral",
+   "title": "Axis",
+   "sub": "",
+   "by": "",
+   "year": "2015",
+   "medium": "Kinetic sculpture, monitor, steel, motor",
+   "size": "106×106×210cm",
+   "shows": [
+    "개인전 《Catedral MAX》, 더 미디엄/앨리스온(2015)"
+   ],
+   "text": "〈Axis〉는 끝없는 성장의 에너지원을 보여준다. 빠르게 회전하는 화면이 빛의 덩어리를 만든다. 그러나 그 바람과 소음은 관객을 불안하게 한다.",
+   "images": [
+    {
+     "src": "img/t/W24.webp",
+     "w": 189,
+     "h": 286,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Axis",
+    "sub": "",
+    "by": "",
+    "medium": "Kinetic sculpture, monitor, steel, motor",
+    "size": "106×106×210cm",
+    "text": "Axis shows the energy source of endless growth. A fast-spinning screen creates a volume of light. But its wind and noise make the audience feel anxious.",
+    "shows": [
+     "Solo exhibition “Catedral MAX”, The Medium: Aliceon, Seoul (2015)"
+    ],
+    "from": "Artist talk, 2026"
+   },
+   "draft": [
+    "text_ko"
+   ],
+   "from": "작가의 연구 발표, 2026"
+  },
+  {
+   "id": "w68",
+   "group": "catedral",
+   "title": "Catedral MAX VR",
+   "sub": "",
+   "by": "",
+   "year": "2015",
+   "medium": "Interactive video, Google Cardboard, smartphone, Unity, Maya, 1080p",
+   "size": "",
+   "shows": [
+    "개인전 《Catedral MAX》, 더 미디엄/앨리스온(2015)",
+    "《Unlimited Space Odyssey》, 화성시미디어센터(2016.12–2017.6)에 영상으로 출품"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W68.webp",
+     "w": 640,
+     "h": 157,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/1d9LUadId9I",
+     "title": "Catedral MAX VR: Tower",
+     "length": "1:06",
+     "en": "Catedral MAX VR: Tower"
+    },
+    {
+     "url": "https://youtu.be/p1fUzqhv4ts",
+     "title": "Catedral MAX VR: Nave",
+     "length": "1:06",
+     "en": "Catedral MAX VR: Nave"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Catedral MAX VR",
+    "sub": "",
+    "by": "",
+    "medium": "Interactive video, Google Cardboard, smartphone, Unity, Maya, 1080p",
+    "size": "",
+    "text": "",
+    "shows": [
+     "Solo exhibition “Catedral MAX”, The Medium: Aliceon, Seoul (2015)",
+     "“Unlimited Space Odyssey”, Hwaseong Media Center (2016.12–2017.6), shown as video"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "shows"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w16",
+   "group": "launchpad",
+   "title": "SLV-LST",
+   "sub": "",
+   "by": "",
+   "year": "2012–2013",
+   "medium": "Paper, fluorescent lamp",
+   "size": "60×60×340cm",
+   "shows": [
+    "제11회 금호영아티스트 《Launch Pad》, 금호미술관(2012)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/w16-1.webp",
+     "w": 2000,
+     "h": 1343,
+     "cap": "제11회 금호영아티스트 《Launch Pad》, 금호미술관, 2012",
+     "en": "11th Kumho Young Artist “Launch Pad”, Kumho Museum, Seoul, 2012"
+    }
+   ],
+   "videos": [],
+   "open": [
+    "year",
+    "medium"
+   ],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "SLV-LST",
+    "sub": "",
+    "by": "",
+    "medium": "Paper, fluorescent lamp",
+    "size": "60×60×340cm",
+    "text": "",
+    "shows": [
+     "11th Kumho Young Artist “Launch Pad”, Kumho Museum, Seoul (2012)"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w09",
+   "group": "launchpad",
+   "title": "우주발사체 DMC",
+   "sub": "SLV-DMC",
+   "by": "",
+   "year": "2010",
+   "medium": "FRP, Fomax, enamel",
+   "size": "67×67×350cm (3 pieces, 가변 설치)",
+   "shows": [
+    "《Priapism-preview》, 서울대 우석홀(2010.12)",
+    "하이서울페스티벌(2010)",
+    "《Priapism》, 쿤스트독(2011.3)",
+    "《Launch Pad》, 금호미술관(2012)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/w16-3.webp",
+     "w": 1500,
+     "h": 2021,
+     "cap": "《Launch Pad》 전시 전경, 금호미술관, 2012. 불이 켜진 〈SLV-LST〉, 〈SLV-SIT〉와 함께 걸려 있다.",
+     "en": "Installation view of “Launch Pad”, Kumho Museum, Seoul, 2012, hanging with the lit SLV-LST and SLV-SIT."
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "SLV-DMC",
+    "sub": "",
+    "by": "",
+    "medium": "FRP, Fomax, enamel",
+    "size": "67×67×350cm (3 pieces, variable installation)",
+    "text": "",
+    "shows": [
+     "“Priapism-preview”, Woosuk Hall, Seoul National University (2010.12)",
+     "Hi Seoul Festival (2010)",
+     "“Priapism”, Kunstdoc, Seoul (2011.3)",
+     "“Launch Pad”, Kumho Museum, Seoul (2012)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "shows",
+    "cap"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w15",
+   "group": "launchpad",
+   "title": "잠실 우주센터 전망대",
+   "sub": "Jam-Sil Space Center Observatory",
+   "by": "",
+   "year": "2012 / 2017",
+   "medium": "Unity 3D, Maya, interactive video, 1080p",
+   "size": "5′4″ (2018 버전)",
+   "shows": [
+    "제주도립미술관(2017) 재설치"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W15.webp",
+     "w": 398,
+     "h": 298,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/312030188",
+     "title": "Jam-sil Space Center Observatory, 2012-2017",
+     "length": "0:34",
+     "en": "Jam-sil Space Center Observatory, 2012-2017"
+    },
+    {
+     "url": "https://vimeo.com/116308732",
+     "title": "Space Center Jamsil Observatory",
+     "length": "0:49",
+     "en": "Space Center Jamsil Observatory"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Jam-Sil Space Center Observatory",
+    "sub": "",
+    "by": "",
+    "medium": "Unity 3D, Maya, interactive video, 1080p",
+    "size": "5′4″ (2018 version)",
+    "text": "",
+    "shows": [
+     "Jeju Museum of Art (2017), reinstalled"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w25",
+   "group": "launchpad",
+   "title": "SLV-LST: burnout",
+   "sub": "",
+   "by": "",
+   "year": "2017",
+   "medium": "Paper, aluminum, projection mapping",
+   "size": "60×60×340cm",
+   "shows": [
+    "제주도립미술관(2017)",
+    "2021 KOSMA 봄 온라인 국제초대전 《Alone Together》(2021)"
+   ],
+   "text": "한국의 건물은 문화적 가치를 만들어 내는 대신 로켓의 연료통처럼 경제 성장을 위해 소모된다. 이륙한 뒤 벌겋게 달아오른 로켓을 프로젝션 매핑으로 비춘다.",
+   "images": [
+    {
+     "src": "img/t/W25.webp",
+     "w": 179,
+     "h": 276,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "SLV-LST: burnout",
+    "sub": "",
+    "by": "",
+    "medium": "Paper, aluminum, projection mapping",
+    "size": "60×60×340cm",
+    "text": "Buildings in Korea are used up for economic growth like rocket fuel tanks, instead of creating cultural value. Projection mapping shows the rocket burning red-hot after liftoff.",
+    "shows": [
+     "Jeju Museum of Art (2017)",
+     "2021 KOSMA Spring International Invitational Exhibition “Alone Together”, online (2021)"
+    ],
+    "from": "Artist talk, 2026"
+   },
+   "draft": [
+    "text_ko"
+   ],
+   "from": "작가의 연구 발표, 2026"
+  },
+  {
+   "id": "w18",
+   "group": "launchpad",
+   "title": "SLV-DMC Launch / SLV-DMC Fact Sheet / Plan for DMC Space Center",
+   "sub": "",
+   "by": "",
+   "year": "2013",
+   "medium": "Ink-jet print",
+   "size": "60×36.7cm / 21×59.4cm(2 pieces) / 19×14.2cm",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W18.webp",
+     "w": 130,
+     "h": 261,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "SLV-DMC Launch / SLV-DMC Fact Sheet / Plan for DMC Space Center",
+    "sub": "",
+    "by": "",
+    "medium": "Ink-jet print",
+    "size": "60×36.7cm / 21×59.4cm(2 pieces) / 19×14.2cm",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w67",
+   "group": "launchpad",
+   "title": "송도 우주센터전망대",
+   "sub": "",
+   "by": "",
+   "year": "2013",
+   "medium": "Unity 3D, Maya, interactive video, 1080p",
+   "size": "",
+   "shows": [
+    "정명 600년 변모하는 도시 인천, 송도 트라이볼(2013)",
+    "《Unlimited Space Odyssey》, 화성시미디어센터(2016.12–2017.6)"
+   ],
+   "text": "",
+   "images": [],
+   "videos": [],
+   "open": [
+    "year"
+   ],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Song-do Space Center Observatory (2013)",
+    "sub": "",
+    "by": "",
+    "medium": "Unity 3D, Maya, interactive video, 1080p",
+    "size": "",
+    "text": "",
+    "shows": [
+     "“Incheon Jeong Myeong 600th Anniversary, Incheon: City of Transformation”, Tri-bowl, Song-do, Incheon (2013)",
+     "“Unlimited Space Odyssey”, Hwaseong Media Center (2016.12–2017.6)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "shows"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w14",
+   "group": "launchpad",
+   "title": "DMC 우주센터 전망대",
+   "sub": "DMC Space Center Observatory",
+   "by": "",
+   "year": "2012",
+   "medium": "Unity 3D, Maya, interactive video, 1080p",
+   "size": "",
+   "shows": [
+    "2012 서울국제미디어아트비엔날레"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W14.webp",
+     "w": 418,
+     "h": 256,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/116308283",
+     "title": "Space Center DMC observatory",
+     "length": "0:49",
+     "en": "Space Center DMC observatory"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "DMC Space Center Observatory",
+    "sub": "",
+    "by": "",
+    "medium": "Unity 3D, Maya, interactive video, 1080p",
+    "size": "",
+    "text": "",
+    "shows": [
+     "2012 Seoul International Media Art Biennale"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w17",
+   "group": "launchpad",
+   "title": "SLV-SIT",
+   "sub": "",
+   "by": "",
+   "year": "2012",
+   "medium": "MDF, Fomax",
+   "size": "50×30×235cm",
+   "shows": [
+    "금호미술관(2012)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W17.webp",
+     "w": 418,
+     "h": 220,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "SLV-SIT",
+    "sub": "",
+    "by": "",
+    "medium": "MDF, Fomax",
+    "size": "50×30×235cm",
+    "text": "",
+    "shows": [
+     "Kumho Museum, Seoul (2012)"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w65",
+   "group": "launchpad",
+   "title": "우주발사체 DMC·R7 비교도",
+   "sub": "",
+   "by": "",
+   "year": "2012",
+   "medium": "Digital drawing",
+   "size": "1600×1200px",
+   "shows": [],
+   "text": "",
+   "images": [],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Comparison of SLV-DMC and R-7",
+    "sub": "",
+    "by": "",
+    "medium": "Digital drawing",
+    "size": "1600×1200px",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [
+    "title"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w11",
+   "group": "launchpad",
+   "title": "우주발사체 SIT 건조",
+   "sub": "Space Launch Vehicle SIT Shipbuilding",
+   "by": "",
+   "year": "2011",
+   "medium": "Single channel video, Maya, 480p",
+   "size": "1′50″",
+   "shows": [
+    "《Priapism》, 쿤스트독(2011)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W11.webp",
+     "w": 418,
+     "h": 211,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Space Launch Vehicle SIT Shipbuilding",
+    "sub": "",
+    "by": "",
+    "medium": "Single channel video, Maya, 480p",
+    "size": "1′50″",
+    "text": "",
+    "shows": [
+     "“Priapism”, Kunstdoc, Seoul (2011)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "shows"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w12",
+   "group": "launchpad",
+   "title": "우주발사체 DMC 드로잉",
+   "sub": "",
+   "by": "",
+   "year": "2011",
+   "medium": "Digital drawing",
+   "size": "1600×2645px",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W12.webp",
+     "w": 151,
+     "h": 280,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "SLV-DMC, drawing",
+    "sub": "",
+    "by": "",
+    "medium": "Digital drawing",
+    "size": "1600×2645px",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [
+    "title"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w13",
+   "group": "launchpad",
+   "title": "인천 송도 우주센터",
+   "sub": "Song-do Space Center Observatory",
+   "by": "",
+   "year": "2011",
+   "medium": "Google Earth, Maya, interactive video, 1080p",
+   "size": "",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W13.webp",
+     "w": 418,
+     "h": 234,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/116310898",
+     "title": "Song-do Space Center",
+     "length": "0:47",
+     "en": "Song-do Space Center"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Song-do Space Center Observatory",
+    "sub": "",
+    "by": "",
+    "medium": "Google Earth, Maya, interactive video, 1080p",
+    "size": "",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w10",
+   "group": "launchpad",
+   "title": "SLV-DMC Launch Failed",
+   "sub": "",
+   "by": "",
+   "year": "2010",
+   "medium": "Digital image, 4880×3626px (2013 ink-jet print)",
+   "size": "30.7×41.3cm (print)",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W10.webp",
+     "w": 367,
+     "h": 298,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "SLV-DMC Launch Failed",
+    "sub": "",
+    "by": "",
+    "medium": "Digital image, 4880×3626px (2013 ink-jet print)",
+    "size": "30.7×41.3cm (print)",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w66",
+   "group": "launchpad",
+   "title": "우주발사체 비교도",
+   "sub": "",
+   "by": "",
+   "year": "2010",
+   "medium": "Digital image (2013 ink-jet print)",
+   "size": "4961×3508px (print 29.7×42cm)",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W66.webp",
+     "w": 640,
+     "h": 452,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Comparison of Space Launch Vehicles",
+    "sub": "",
+    "by": "",
+    "medium": "Digital image (2013 ink-jet print)",
+    "size": "4961×3508px (print 29.7×42cm)",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [
+    "title"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w07",
+   "group": "sustainable",
+   "title": "Sustainable World",
+   "sub": "",
+   "by": "",
+   "year": "2009",
+   "medium": "Maya 3D, single channel 3D video animation, 720p",
+   "size": "2′22″ loop",
+   "shows": [
+    "《Priapism》, 쿤스트독(2011)"
+   ],
+   "text": "대규모 건설 사업으로 지탱되는 한국 경제를 그린다.",
+   "images": [
+    {
+     "src": "img/t/W07.webp",
+     "w": 418,
+     "h": 165,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/116310043",
+     "title": "Sustainable World",
+     "length": "0:55",
+     "en": "Sustainable World"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Sustainable World",
+    "sub": "",
+    "by": "",
+    "medium": "Maya 3D, single channel 3D video animation, 720p",
+    "size": "2′22″ loop",
+    "text": "The Korean economy sustained by massive construction projects.",
+    "shows": [
+     "“Priapism”, Kunstdoc, Seoul (2011)"
+    ],
+    "from": "Artist talk, 2026"
+   },
+   "draft": [
+    "shows",
+    "text_ko"
+   ],
+   "from": "작가의 연구 발표, 2026"
+  },
+  {
+   "id": "w19",
+   "group": "sustainable",
+   "title": "활강",
+   "sub": "Downhill",
+   "by": "",
+   "year": "2013–2014",
+   "medium": "Acrylic, wood, plaster, die-cast models, installation",
+   "size": "가변 설치 (Pony 18.5×35cm 외)",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W19.webp",
+     "w": 314,
+     "h": 239,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [
+    "year"
+   ],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Downhill",
+    "sub": "",
+    "by": "",
+    "medium": "Acrylic, wood, plaster, die-cast models, installation",
+    "size": "Variable installation (Pony 18.5×35cm and others)",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w08",
+   "group": "sustainable",
+   "title": "Generator",
+   "sub": "Sustainable World – Generator",
+   "by": "",
+   "year": "2010",
+   "medium": "Engine, steel, acrylic, Arduino, media installation",
+   "size": "160×30×40cm",
+   "shows": [
+    "《Priapism》, 쿤스트독(2011)"
+   ],
+   "text": "구조물을 거듭 부수고 다시 지으며 끝없는 에너지를 만들어 낸다.",
+   "images": [
+    {
+     "src": "img/t/W08.webp",
+     "w": 418,
+     "h": 250,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/116310686",
+     "title": "Generator",
+     "length": "0:21",
+     "en": "Generator"
+    }
+   ],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Generator",
+    "sub": "Sustainable World – Generator",
+    "by": "",
+    "medium": "Engine, steel, acrylic, Arduino, media installation",
+    "size": "160×30×40cm",
+    "text": "Generating endless energy by repeatedly destroying and rebuilding structures.",
+    "shows": [
+     "“Priapism”, Kunstdoc, Seoul (2011)"
+    ],
+    "from": "Artist talk, 2026"
+   },
+   "draft": [
+    "shows",
+    "text_ko"
+   ],
+   "from": "작가의 연구 발표, 2026"
+  },
+  {
+   "id": "w74",
+   "group": "kimhyun",
+   "title": "With Starvi",
+   "sub": "",
+   "by": "김과현씨 (김원화, 현창민)",
+   "year": "2021",
+   "medium": "Animated 3D model",
+   "size": "150×150×100cm",
+   "shows": [
+    "2021 KOSMA 가을 국제초대전 《Deep in Virtuality》, eKOSMA gallery 온라인(2021.12.11–12.31)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W74.webp",
+     "w": 900,
+     "h": 493,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "With Starvi",
+    "sub": "",
+    "by": "Kim & Hyun (Kim Wonhwa, Hyun Changmin)",
+    "medium": "Animated 3D model",
+    "size": "150×150×100cm",
+    "text": "",
+    "shows": [
+     "2021 KOSMA Fall International Invitational Exhibition “Deep in Virtuality”, eKOSMA Gallery, online (2021.12.11–12.31)"
+    ],
+    "from": ""
+   },
+   "draft": [],
+   "from": ""
+  },
+  {
+   "id": "w36",
+   "group": "kimhyun",
+   "title": "Chill Dude Chill",
+   "sub": "",
+   "by": "김과현씨 (김원화, 현창민)",
+   "year": "2020",
+   "medium": "Façade animation, Maya",
+   "size": "",
+   "shows": [
+    "현대모터스튜디오 고양",
+    "현대모터갤러리(세종문화회관)",
+    "현대모터스튜디오 부산 미디어 파사드"
+   ],
+   "text": "외계인 스타비는 코로나바이러스를 나타낸다. 스타비가 아이스크림 세계를 침략한다.",
+   "images": [
+    {
+     "src": "img/t/W36.webp",
+     "w": 418,
+     "h": 140,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/NodCWihi_pI",
+     "title": "Chill Dude Chill, 2022, K&H(Kim Wonhwa, Hyun Changmin)",
+     "length": "4:18",
+     "en": "Chill Dude Chill, 2022, K&H(Kim Wonhwa, Hyun Changmin)"
+    },
+    {
+     "url": "https://youtu.be/BRXBrZvcI_U",
+     "title": "Chill Dude Chill preview",
+     "length": "4:18",
+     "en": "Chill Dude Chill preview"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Chill Dude Chill",
+    "sub": "",
+    "by": "Kim & Hyun (Kim Wonhwa, Hyun Changmin)",
+    "medium": "Façade animation, Maya",
+    "size": "",
+    "text": "The alien Stavi represents the coronavirus. Stavi invades the ice cream world.",
+    "shows": [
+     "Hyundai Motor Studio Goyang",
+     "Hyundai Motor Gallery, Sejong Center, Seoul",
+     "Hyundai Motor Studio Busan, media façade"
+    ],
+    "from": "Artist talk, 2026"
+   },
+   "draft": [
+    "shows",
+    "text_ko"
+   ],
+   "from": "작가의 연구 발표, 2026"
+  },
+  {
+   "id": "w69",
+   "group": "kimhyun",
+   "title": "견지망월",
+   "sub": "見指忘月",
+   "by": "김과현씨 (김원화, 현창민)",
+   "year": "2014",
+   "medium": "3 channel video animation, loop",
+   "size": "가변 크기",
+   "shows": [
+    "《같은 달 아래(에서)》, 서울시민청 갤러리(2014.10)",
+    "《Super Romantics》, 대구예술발전소(2014)",
+    "클레이아크 김해미술관",
+    "《Unlimited Space Odyssey》, 화성시미디어센터(2016.12–2017.6)"
+   ],
+   "text": "현대사회의 폐기물이나 무의미한 대상들을 거대서사의 주역으로 등장시켜 과장과 허구를 동원한 시각적 수사에 스스로 몰입함으로써 극도의 유머와 아이러니를 유발하는 작업을 하는 김과현씨(김원화와 현창민)의 작업인 〈見指忘月〉은 ‘달은 보지 않고 가리키는 손가락만 바라본다’라는 의미의 고사성어에서 비롯되었다. 이 작품은 2014년 10월 서울시민청 갤러리에서 열린 〈같은 달 아래에서〉전에 출품되었던 같은 제목의 작품의 후속작으로, 3채널 비디오의 큰 스케일에 좀 더 긴 장편으로 증강 제작되었다.\n\n달 탐사우주선의 난파에서 살아남은 실험용 초파리와 승무원의 잘린 손가락이 함께 살아남아 달 표면에 착륙하여 살아간다는 줄거리의 이 애니메이션 작품은, 세계와 사회의 구조적인 모순들에도 불구하고 가장 왜소한 존재들이 서로에 대한 공감과 신뢰를 의존하여 살아남는 현실을 비유적으로 다루고 있다.",
+   "images": [
+    {
+     "src": "img/t/W69.webp",
+     "w": 640,
+     "h": 116,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/jWLSItE9Ues",
+     "title": "견지망월, 2014, preview",
+     "length": "7:23",
+     "en": "Gyunjimangwol, 2014, preview"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Gyunjimangwol",
+    "sub": "見指忘月: looking only at the finger that points to the moon",
+    "by": "Kim & Hyun (Kim Wonhwa, Hyun Changmin)",
+    "medium": "3 channel video animation, loop",
+    "size": "Variable size",
+    "text": "Kim & Hyun (Kim Wonhwa and Hyun Changmin) cast the waste and meaningless objects of modern society as heroes of grand narratives, and lose themselves in a visual rhetoric of exaggeration and fiction that provokes extreme humor and irony. Gyunjimangwol takes its title from an old saying about looking only at the pointing finger and not at the moon. It follows an earlier work of the same title, shown in “Under the Same Moon” at Seoul Citizen Hall Gallery in October 2014, and was expanded into a longer piece on the large scale of three-channel video.\n\nThe animation tells of a laboratory fruit fly and the severed finger of a crew member, who survive the wreck of a lunar spacecraft, land on the surface of the moon and live on together. It is a figurative treatment of a reality in which, despite the structural contradictions of the world and society, the smallest of beings survive by depending on empathy and trust in one another.",
+    "shows": [
+     "“Under the Same Moon”, Seoul Citizen Hall Gallery (2014.10)",
+     "“Super Romantics”, Daegu Art Factory (2014)",
+     "Clayarch Gimhae Museum",
+     "“Unlimited Space Odyssey”, Hwaseong Media Center (2016.12–2017.6)"
+    ],
+    "from": "Kim & Hyun, artist portfolio, 2016"
+   },
+   "draft": [
+    "shows",
+    "text"
+   ],
+   "from": "김과현씨, 작가 포트폴리오, 2016"
+  },
+  {
+   "id": "w01",
+   "group": "kimhyun",
+   "title": "HELICOPTER",
+   "sub": "바나나맛 우유 시리즈",
+   "by": "김과현씨 (김원화, 현창민)",
+   "year": "2007",
+   "medium": "PET, steel",
+   "size": "220×240×240cm",
+   "shows": [
+    "서울대 서양화과 졸업전시(2007)"
+   ],
+   "text": "김과현씨의 첫 번째 공동 작업인 〈바나나맛 우유 시리즈〉는 한국의 개발시대가 내포하고 있는 ‘달콤한 추억’과 ‘비극적 폭력성’을, 바나나맛 우유와 야쿠르트를 사용하여 만든 일종의 우화이다. 서구인 못지않은 한국인을 만들기 위해 우유급식을 시행했으나 대부분의 한국인들은 유당을 분해하지 못하여 거부감이 있었다. 그런 한국인을 위해 만들어진 ‘향우유’, 여러 가지 향 중에서도 당시엔 너무나 비싸서 쉽게 먹을 수 없었던 과일인 바나나의 향을 첨가한 바나나맛 우유는 한국의 급속한 근대화의 여러 모습들을 상징적으로 보여줄 수 있는 소재이다.\n\n〈바나나맛 우유 시리즈〉에서 ‘바나나맛 우유’는 5가지 형태(공격 헬기, 불도저, 장군상, 탱크, 시위 진압용 차량)로 변신한다. 이 5가지 형태는 미국, 국토개발, 민족주의, 군사문화, 민주화 운동 등을 대유법으로 보여주는 것이다. 이렇게 재창조된 과거를, 설치·영상·드로잉을 사용하여 박물관 형식으로 보여주었다. 국민을 훈육하고 국민이라는 정체성을 만들어내기 위해 근대에 활용되던 방식을 차용함으로써 작품에 담긴 의미를 더 잘 드러내기 위해서다.",
+   "images": [
+    {
+     "src": "img/t/W01.webp",
+     "w": 418,
+     "h": 288,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "HELICOPTER",
+    "sub": "BANANA TASTED MILK series",
+    "by": "Kim & Hyun (Kim Wonhwa, Hyun Changmin)",
+    "medium": "PET, steel",
+    "size": "220×240×240cm",
+    "text": "The BANANA TASTED MILK series, the first joint work by Kim & Hyun, is a kind of fable about the “sweet memories” and “tragic violence” held within Korea’s era of development, told with banana-flavored milk and yakult. Milk was served in schools to raise Koreans who would be the equal of Westerners, but most could not digest lactose and disliked it. Flavored milk was made for them. Banana milk, scented with a fruit then too expensive to eat easily, can stand for many sides of the country’s rapid modernization.\n\nIn the series, banana milk transforms into five forms: an attack helicopter, a bulldozer, the statue of a general, a tank and a riot control vehicle. By synecdoche they show the United States, national land development, nationalism, military culture and the democratization movement. This recreated past was presented in the manner of a museum, with installation, video and drawing. It borrows the method that the modern era used to discipline people and give them the identity of a nation, so that the meaning of the work comes through more clearly.",
+    "shows": [
+     "Graduation exhibition, Department of Painting, Seoul National University (2007)"
+    ],
+    "from": "Kim & Hyun, artist portfolio, 2016"
+   },
+   "draft": [
+    "shows",
+    "text"
+   ],
+   "from": "김과현씨, 작가 포트폴리오, 2016"
+  },
+  {
+   "id": "w03",
+   "group": "kimhyun",
+   "title": "TANK",
+   "sub": "바나나맛 우유 시리즈",
+   "by": "김과현씨 (김원화, 현창민)",
+   "year": "2009",
+   "medium": "FRP, steel",
+   "size": "180×220×184cm",
+   "shows": [],
+   "text": "〈바나나맛 우유 시리즈〉에서 ‘바나나맛 우유’는 5가지 형태(공격 헬기, 불도저, 장군상, 탱크, 시위 진압용 차량)로 변신한다. 이 5가지 형태는 미국, 국토개발, 민족주의, 군사문화, 민주화 운동 등을 대유법으로 보여주는 것이다. 이렇게 재창조된 과거를, 설치·영상·드로잉을 사용하여 박물관 형식으로 보여주었다. 국민을 훈육하고 국민이라는 정체성을 만들어내기 위해 근대에 활용되던 방식을 차용함으로써 작품에 담긴 의미를 더 잘 드러내기 위해서다.",
+   "images": [
+    {
+     "src": "img/t/W03.webp",
+     "w": 418,
+     "h": 288,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "TANK",
+    "sub": "BANANA TASTED MILK series",
+    "by": "Kim & Hyun (Kim Wonhwa, Hyun Changmin)",
+    "medium": "FRP, steel",
+    "size": "180×220×184cm",
+    "text": "In the BANANA TASTED MILK series, banana milk transforms into five forms: an attack helicopter, a bulldozer, the statue of a general, a tank and a riot control vehicle. By synecdoche they show the United States, national land development, nationalism, military culture and the democratization movement. This recreated past was presented in the manner of a museum, with installation, video and drawing. It borrows the method that the modern era used to discipline people and give them the identity of a nation, so that the meaning of the work comes through more clearly.",
+    "shows": [],
+    "from": "Kim & Hyun, artist portfolio, 2016"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "김과현씨, 작가 포트폴리오, 2016"
+  },
+  {
+   "id": "w04",
+   "group": "kimhyun",
+   "title": "DUCK & COVER",
+   "sub": "바나나맛 우유 시리즈",
+   "by": "김과현씨 (김원화, 현창민)",
+   "year": "2009",
+   "medium": "Mixed media, plastic, wood, projector",
+   "size": "가변 크기",
+   "shows": [
+    "쌈지스페이스(2009)"
+   ],
+   "text": "〈바나나맛 우유 시리즈〉에서 ‘바나나맛 우유’는 5가지 형태(공격 헬기, 불도저, 장군상, 탱크, 시위 진압용 차량)로 변신한다. 이 5가지 형태는 미국, 국토개발, 민족주의, 군사문화, 민주화 운동 등을 대유법으로 보여주는 것이다. 이렇게 재창조된 과거를, 설치·영상·드로잉을 사용하여 박물관 형식으로 보여주었다. 국민을 훈육하고 국민이라는 정체성을 만들어내기 위해 근대에 활용되던 방식을 차용함으로써 작품에 담긴 의미를 더 잘 드러내기 위해서다.",
+   "images": [
+    {
+     "src": "img/t/W04.webp",
+     "w": 418,
+     "h": 288,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "DUCK & COVER",
+    "sub": "BANANA TASTED MILK series",
+    "by": "Kim & Hyun (Kim Wonhwa, Hyun Changmin)",
+    "medium": "Mixed media, plastic, wood, projector",
+    "size": "Variable size",
+    "text": "In the BANANA TASTED MILK series, banana milk transforms into five forms: an attack helicopter, a bulldozer, the statue of a general, a tank and a riot control vehicle. By synecdoche they show the United States, national land development, nationalism, military culture and the democratization movement. This recreated past was presented in the manner of a museum, with installation, video and drawing. It borrows the method that the modern era used to discipline people and give them the identity of a nation, so that the meaning of the work comes through more clearly.",
+    "shows": [
+     "Ssamzie Space, Seoul (2009)"
+    ],
+    "from": "Kim & Hyun, artist portfolio, 2016"
+   },
+   "draft": [
+    "shows",
+    "text"
+   ],
+   "from": "김과현씨, 작가 포트폴리오, 2016"
+  },
+  {
+   "id": "w05",
+   "group": "kimhyun",
+   "title": "합체 로봇-Z",
+   "sub": "바나나맛 우유 시리즈",
+   "by": "김과현씨 (김원화, 현창민)",
+   "year": "2009",
+   "medium": "MDF, plastic, LED",
+   "size": "50×27×45cm",
+   "shows": [],
+   "text": "〈바나나맛 우유 시리즈〉에서 ‘바나나맛 우유’는 5가지 형태(공격 헬기, 불도저, 장군상, 탱크, 시위 진압용 차량)로 변신한다. 이 5가지 형태는 미국, 국토개발, 민족주의, 군사문화, 민주화 운동 등을 대유법으로 보여주는 것이다. 이렇게 재창조된 과거를, 설치·영상·드로잉을 사용하여 박물관 형식으로 보여주었다. 국민을 훈육하고 국민이라는 정체성을 만들어내기 위해 근대에 활용되던 방식을 차용함으로써 작품에 담긴 의미를 더 잘 드러내기 위해서다.",
+   "images": [
+    {
+     "src": "img/t/W05.webp",
+     "w": 180,
+     "h": 242,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "Combining Robot-Z",
+    "sub": "BANANA TASTED MILK series",
+    "by": "Kim & Hyun (Kim Wonhwa, Hyun Changmin)",
+    "medium": "MDF, plastic, LED",
+    "size": "50×27×45cm",
+    "text": "In the BANANA TASTED MILK series, banana milk transforms into five forms: an attack helicopter, a bulldozer, the statue of a general, a tank and a riot control vehicle. By synecdoche they show the United States, national land development, nationalism, military culture and the democratization movement. This recreated past was presented in the manner of a museum, with installation, video and drawing. It borrows the method that the modern era used to discipline people and give them the identity of a nation, so that the meaning of the work comes through more clearly.",
+    "shows": [],
+    "from": "Kim & Hyun, artist portfolio, 2016"
+   },
+   "draft": [
+    "title",
+    "text"
+   ],
+   "from": "김과현씨, 작가 포트폴리오, 2016"
+  },
+  {
+   "id": "w06",
+   "group": "kimhyun",
+   "title": "EMBLEM",
+   "sub": "바나나맛 우유 시리즈",
+   "by": "김과현씨 (김원화, 현창민)",
+   "year": "2009",
+   "medium": "Acrylic panel",
+   "size": "R60cm (가변)",
+   "shows": [],
+   "text": "〈바나나맛 우유 시리즈〉에서 ‘바나나맛 우유’는 5가지 형태(공격 헬기, 불도저, 장군상, 탱크, 시위 진압용 차량)로 변신한다. 이 5가지 형태는 미국, 국토개발, 민족주의, 군사문화, 민주화 운동 등을 대유법으로 보여주는 것이다. 이렇게 재창조된 과거를, 설치·영상·드로잉을 사용하여 박물관 형식으로 보여주었다. 국민을 훈육하고 국민이라는 정체성을 만들어내기 위해 근대에 활용되던 방식을 차용함으로써 작품에 담긴 의미를 더 잘 드러내기 위해서다.",
+   "images": [
+    {
+     "src": "img/t/W06.webp",
+     "w": 267,
+     "h": 300,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "EMBLEM",
+    "sub": "BANANA TASTED MILK series",
+    "by": "Kim & Hyun (Kim Wonhwa, Hyun Changmin)",
+    "medium": "Acrylic panel",
+    "size": "R60cm (variable)",
+    "text": "In the BANANA TASTED MILK series, banana milk transforms into five forms: an attack helicopter, a bulldozer, the statue of a general, a tank and a riot control vehicle. By synecdoche they show the United States, national land development, nationalism, military culture and the democratization movement. This recreated past was presented in the manner of a museum, with installation, video and drawing. It borrows the method that the modern era used to discipline people and give them the identity of a nation, so that the meaning of the work comes through more clearly.",
+    "shows": [],
+    "from": "Kim & Hyun, artist portfolio, 2016"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "김과현씨, 작가 포트폴리오, 2016"
+  },
+  {
+   "id": "w02",
+   "group": "kimhyun",
+   "title": "HELICOPTER Transform",
+   "sub": "바나나맛 우유 시리즈",
+   "by": "김과현씨 (김원화, 현창민)",
+   "year": "2008",
+   "medium": "Interactive video installation",
+   "size": "500×400cm",
+   "shows": [],
+   "text": "〈바나나맛 우유 시리즈〉에서 ‘바나나맛 우유’는 5가지 형태(공격 헬기, 불도저, 장군상, 탱크, 시위 진압용 차량)로 변신한다. 이 5가지 형태는 미국, 국토개발, 민족주의, 군사문화, 민주화 운동 등을 대유법으로 보여주는 것이다. 이렇게 재창조된 과거를, 설치·영상·드로잉을 사용하여 박물관 형식으로 보여주었다. 국민을 훈육하고 국민이라는 정체성을 만들어내기 위해 근대에 활용되던 방식을 차용함으로써 작품에 담긴 의미를 더 잘 드러내기 위해서다.",
+   "images": [
+    {
+     "src": "img/t/W02.webp",
+     "w": 187,
+     "h": 269,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": false,
+   "hidden": false,
+   "en": {
+    "title": "HELICOPTER Transform",
+    "sub": "BANANA TASTED MILK series",
+    "by": "Kim & Hyun (Kim Wonhwa, Hyun Changmin)",
+    "medium": "Interactive video installation",
+    "size": "500×400cm",
+    "text": "In the BANANA TASTED MILK series, banana milk transforms into five forms: an attack helicopter, a bulldozer, the statue of a general, a tank and a riot control vehicle. By synecdoche they show the United States, national land development, nationalism, military culture and the democratization movement. This recreated past was presented in the manner of a museum, with installation, video and drawing. It borrows the method that the modern era used to discipline people and give them the identity of a nation, so that the meaning of the work comes through more clearly.",
+    "shows": [],
+    "from": "Kim & Hyun, artist portfolio, 2016"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "김과현씨, 작가 포트폴리오, 2016"
+  },
+  {
+   "id": "w64",
+   "group": "",
+   "title": "The Decision Was Yours",
+   "sub": "당신의 결정",
+   "by": "",
+   "year": "2026",
+   "medium": "AI 생성 영상 (Higgsfield, Kling 등), 4K",
+   "size": "2′07″",
+   "shows": [
+    "2026 KOSMA 가을 국제초대전 《다시, 인간 — Human, Again》, 더플럭스 더플로우(2026.12.15–12.20)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/w64-1.webp",
+     "w": 1600,
+     "h": 900,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [
+    "size"
+   ],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "The Decision Was Yours",
+    "sub": "",
+    "by": "",
+    "medium": "AI-generated video (Higgsfield, Kling, etc.), 4K",
+    "size": "2′07″",
+    "text": "",
+    "shows": [
+     "2026 KOSMA Fall International Invitational Exhibition “Human, Again”, Gallery THE FLUX, THE FLOW (2026.12.15–12.20)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "medium"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w63",
+   "group": "",
+   "title": "함께 만드는 우리의 이야기",
+   "sub": "",
+   "by": "김원화 외 10인",
+   "year": "2026",
+   "medium": "Interactive media wall, VVVV, touch screen",
+   "size": "300×300×400cm",
+   "shows": [
+    "대구섬유박물관 《손끝으로 이어진 시간》(2026.6–8), 김원화 외 10인 공동(학생 참여)"
+   ],
+   "text": "",
+   "images": [],
+   "videos": [],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Our Story, Made Together",
+    "sub": "",
+    "by": "Kim Wonhwa and ten others",
+    "medium": "Interactive media wall, VVVV, touch screen",
+    "size": "300×300×400cm",
+    "text": "",
+    "shows": [
+     "“Time Connected by Fingertips”, Daegu Textile Museum (2026.6–8), by Kim Wonhwa and ten others, with students"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "title",
+    "by",
+    "shows"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w49",
+   "group": "",
+   "title": "계유정난",
+   "sub": "",
+   "by": "김원화, 서용선",
+   "year": "2025",
+   "medium": "2 channel video",
+   "size": "",
+   "shows": [
+    "《서용선의 역사화: 계유정난》, Discourse on Art(2025.3)"
+   ],
+   "text": "",
+   "images": [],
+   "videos": [],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Gyeyujeongnan",
+    "sub": "癸酉靖難, the coup of 1453",
+    "by": "Kim Wonhwa, Suh Yongsun",
+    "medium": "2 channel video",
+    "size": "",
+    "text": "",
+    "shows": [
+     "“Suh Yongsun’s History Paintings: Gyeyujeongnan”, Discourse on Art, Seoul (2025.3)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "title",
+    "sub",
+    "by",
+    "shows"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w54",
+   "group": "",
+   "title": "직조된 그림자",
+   "sub": "Woven Shadow",
+   "by": "",
+   "year": "2025",
+   "medium": "모션 인식 인터랙티브 미디어월",
+   "size": "",
+   "shows": [
+    "대구섬유박물관 《Beyond Textile: 섬유, 경계를 넘다》(2025.6–10)"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W54.webp",
+     "w": 224,
+     "h": 298,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Woven Shadow",
+    "sub": "",
+    "by": "",
+    "medium": "Motion-sensing interactive media wall",
+    "size": "",
+    "text": "",
+    "shows": [
+     "“Beyond Textile”, Daegu Textile Museum (2025.6–10)"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "medium",
+    "shows"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w73",
+   "group": "",
+   "title": "여좌천 AR 카드 실험",
+   "sub": "",
+   "by": "",
+   "year": "",
+   "medium": "AR, 카드",
+   "size": "",
+   "shows": [],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W73.webp",
+     "w": 361,
+     "h": 326,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [],
+   "open": [
+    "year"
+   ],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Yeojwacheon AR Card Test",
+    "sub": "",
+    "by": "",
+    "medium": "AR, cards",
+    "size": "",
+    "text": "",
+    "shows": [],
+    "from": ""
+   },
+   "draft": [
+    "title",
+    "medium"
+   ],
+   "from": ""
+  },
+  {
+   "id": "w26",
+   "group": "",
+   "title": "Space Habitat – Lord of Light",
+   "sub": "",
+   "by": "",
+   "year": "2018",
+   "medium": "3 channel surround vision, interactive video, Unity 3D, Maya",
+   "size": "",
+   "shows": [
+    "광주(2018)"
+   ],
+   "text": "광주 민주화 운동, 광주 비엔날레로 대표되는 광주는 외부에 거주하는 작가에게 단편적으로 압축된 객체 또는 아직 밝혀지지 않은 역사적 비밀의 공간으로 인식된다. 광주는 외부인에게 민주화를 위한 희생에 대해 부채의식을 느끼게 한다. 민주화의 성지로서 광주는 빛을 가진 도시이다. 그러나 그 광휘는 관찰자가 내부에 접근하기 어렵게 한다.\n\n이러한 인식을 바탕으로 광주를 독립된 우주 거주지로 객체화한다. 그리고 아직 숨겨진 이야기들은 표면 내부의 공간에서 만들어지거나 발견된다.",
+   "images": [
+    {
+     "src": "img/t/W26.webp",
+     "w": 418,
+     "h": 162,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://vimeo.com/312026839",
+     "title": "Space Habitat- Lord of Light, 2018",
+     "length": "2:29",
+     "en": "Space Habitat- Lord of Light, 2018"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Space Habitat – Lord of Light",
+    "sub": "",
+    "by": "",
+    "medium": "3 channel surround vision, interactive video, Unity 3D, Maya",
+    "size": "",
+    "text": "To an artist who lives elsewhere, Gwangju, represented by its democratization movement and its biennale, appears as a compressed, fragmentary object, or as a space of historical secrets not yet revealed. It gives outsiders a sense of debt for the sacrifices made for democracy. As a sacred site of democratization, Gwangju is a city that holds light. But that radiance makes it hard for an observer to come inside.\n\nFrom this perception, the work turns Gwangju into an independent space habitat. Stories that are still hidden are made or discovered in the space beneath its surface.",
+    "shows": [
+     "Gwangju (2018)"
+    ],
+    "from": "Artist portfolio, 2020"
+   },
+   "draft": [
+    "text"
+   ],
+   "from": "작가 포트폴리오, 2020"
+  },
+  {
+   "id": "w72",
+   "group": "",
+   "title": "Castaway 비디오 포스터",
+   "sub": "castaway 2018 video poster",
+   "by": "",
+   "year": "2018",
+   "medium": "Video poster",
+   "size": "",
+   "shows": [
+    "《Castaway》(2018), 4인전"
+   ],
+   "text": "",
+   "images": [
+    {
+     "src": "img/t/W72.webp",
+     "w": 320,
+     "h": 695,
+     "cap": "",
+     "en": ""
+    }
+   ],
+   "videos": [
+    {
+     "url": "https://youtu.be/oYhMVAbgfkY",
+     "title": "castaway 2018 video poster",
+     "length": "4:25",
+     "en": "castaway 2018 video poster"
+    }
+   ],
+   "open": [],
+   "front": true,
+   "hidden": false,
+   "en": {
+    "title": "Castaway 2018 video poster",
+    "sub": "",
+    "by": "",
+    "medium": "Video poster",
+    "size": "",
+    "text": "",
+    "shows": [
+     "“Castaway” (2018), four-person exhibition"
+    ],
+    "from": ""
+   },
+   "draft": [
+    "shows"
+   ],
+   "from": ""
+  }
+ ],
+ "texts": [
+  {
+   "id": "c01",
+   "kind": "비평",
+   "writer": "황정인",
+   "bio": "사루비아다방 큐레이터, 미팅룸 편집장(글 발표 당시)",
+   "title": "이념의 판타지가 머무는 그 곳",
+   "source": "개인전 《Catedral MAX》, 더 미디엄",
+   "year": "2015",
+   "intro": "멈추지 않는 성장에 대한 믿음을 종교적 신앙에 견주어 《Catedral MAX》를 읽는다. 세계무역센터와 고딕 성당을 겹친 모형, 디지털 스테인드글라스 같은 〈Invisible Hand〉를 차례로 짚고, SF적 상상력이 예술의 사회적 역할을 되살린다고 본다.",
+   "full": "",
+   "works": [
+    "w20",
+    "w21",
+    "w22",
+    "w24",
+    "w68",
+    "w07"
+   ],
+   "en": {
+    "title": "Where the Fantasy of Ideology Dwells",
+    "writer": "Hwang Jungin",
+    "bio": "Curator, Project Space Sarubia; editor-in-chief, Meetingroom (at the time of writing)",
+    "source": "Solo exhibition “Catedral MAX”, The Medium",
+    "intro": "Reads “Catedral MAX” by setting the belief in endless growth beside religious faith. It moves from the model that merges the World Trade Center with a Gothic cathedral to Invisible Hand, which resembles digital stained glass, and sees the science-fiction imagination as restoring a social role to art.",
+    "full": ""
+   },
+   "draft": [
+    "title",
+    "writer",
+    "bio",
+    "intro"
+   ]
+  },
+  {
+   "id": "c02",
+   "kind": "비평",
+   "writer": "정영목",
+   "bio": "서울대학교 교수(글 발표 당시)",
+   "title": "김원화의 개인전 〈최대성당(Catedral Max)〉",
+   "source": "개인전 《Catedral MAX》, 더 미디엄",
+   "year": "2015",
+   "intro": "미사일과 권력에서 종교로 옮겨 간 관심을 따라간다. 과학, 기술, 종교의 결합을 낙관한 바우하우스와 달리 김원화는 셋을 비판적으로 잇고, 그 역설이 조형의 힘이 된다고 평가한다.",
+   "full": "",
+   "works": [
+    "w20",
+    "w21",
+    "w22",
+    "w23",
+    "w24",
+    "w15"
+   ],
+   "en": {
+    "title": "Kim Wonhwa’s Solo Exhibition “Catedral Max”",
+    "writer": "Chung Youngmok",
+    "bio": "Professor, Seoul National University (at the time of writing)",
+    "source": "Solo exhibition “Catedral MAX”, The Medium",
+    "intro": "Follows the artist’s interest as it moves from missiles and power to religion. Where the Bauhaus was optimistic about joining science, technology and religion, Kim joins them critically, and the essay finds the strength of his forms in that paradox.",
+    "full": ""
+   },
+   "draft": [
+    "title",
+    "writer",
+    "bio",
+    "intro"
+   ]
+  },
+  {
+   "id": "c03",
+   "kind": "비평",
+   "writer": "유원준",
+   "bio": "매체미학, 앨리스온 디렉터",
+   "title": "현재에서 시도된 미래. 라디오키트 세대의 유토피아적 기술-세계 파괴하기",
+   "source": "작가 평론 (국문·영문)",
+   "year": "",
+   "intro": "과학상자와 라디오키트로 미래를 꿈꾼 1980년대 세대의 감수성에서 출발한다. 바나나맛 우유를 개발 시대의 알레고리로, Launch Pad를 가상과 현실이 만나는 자리로 읽는다.",
+   "full": "",
+   "works": [
+    "w01",
+    "w02",
+    "w03",
+    "w04",
+    "w05",
+    "w06",
+    "w07",
+    "w08",
+    "w09",
+    "w13",
+    "w14"
+   ],
+   "en": {
+    "title": "Future, Attempted by Present. Radio Kit Generation Destroying Utopian Technology-World",
+    "writer": "Yoo Won-joon",
+    "bio": "Art critic, director of AliceOn",
+    "source": "Essay on the artist (Korean, English)",
+    "intro": "Begins with the sensibility of a 1980s generation that dreamed of the future through science boxes and radio kits. It reads Banana Tasted Milk as an allegory of the era of development, and Launch Pad as the point where the virtual and the real meet.",
+    "full": ""
+   },
+   "draft": [
+    "intro"
+   ]
+  },
+  {
+   "id": "c04",
+   "kind": "비평",
+   "writer": "이재준",
+   "bio": "미학",
+   "title": "평행하게 돌돌말린 '아이러니 프로세싱'",
+   "source": "작가 평론",
+   "year": "",
+   "intro": "진짜와 가짜 사이의 바나나맛 우유에서 시작해, 끝없이 도는 성장의 고리를 보여 주는 〈Generator〉와 부풀려진 허구로서의 로켓을 거친다. 첨단 기술 자체를 아이러니를 만들어 내는 매체로 본다.",
+   "full": "",
+   "works": [
+    "w01",
+    "w02",
+    "w03",
+    "w04",
+    "w05",
+    "w06",
+    "w07",
+    "w08",
+    "w09",
+    "w12",
+    "w14",
+    "w15"
+   ],
+   "en": {
+    "title": "“Irony Processing” Rolled Up in Parallel",
+    "writer": "Lee Jaejoon",
+    "bio": "Aesthetics",
+    "source": "Essay on the artist",
+    "intro": "Starts from a banana milk that sits between the real and the fake, and passes through Generator, with its endless loop of growth, to the rocket as inflated fiction. It sees advanced technology itself as the medium that produces irony.",
+    "full": ""
+   },
+   "draft": [
+    "title",
+    "writer",
+    "bio",
+    "source",
+    "intro"
+   ]
+  },
+  {
+   "id": "c05",
+   "kind": "비평",
+   "writer": "현소영",
+   "bio": "",
+   "title": "김원화ㆍ어떤 개발을 위한 발사체에 관하여",
+   "source": "미술세계, 106–109쪽 (Blooming Young Artists)",
+   "year": "2012",
+   "intro": "금호미술관 《Launch Pad》를 소개하며 초고층 빌딩을 스스로 타서 사라지는 발사체에 견준다. 작가의 말을 인용해 Priapism 개념과, 관객이 게임 스틱으로 미래의 상암동을 돌아보는 〈DMC 우주센터 전망대〉를 설명한다.",
+   "full": "",
+   "works": [
+    "w07",
+    "w08",
+    "w09",
+    "w12",
+    "w14",
+    "w16",
+    "w17",
+    "w65"
+   ],
+   "en": {
+    "title": "Kim Wonhwa: On a Launch Vehicle for Some Development",
+    "writer": "Hyun Soyoung",
+    "bio": "",
+    "source": "Misulsegye, pp. 106–109 (Blooming Young Artists)",
+    "intro": "Introduces “Launch Pad” at the Kumho Museum and compares skyscrapers to launch vehicles that burn themselves away. Quoting the artist, it explains the idea of priapism and DMC Space Center Observatory, where visitors use a game stick to look around a future Sangam-dong.",
+    "full": ""
+   },
+   "draft": [
+    "title",
+    "writer",
+    "source",
+    "intro"
+   ]
+  },
+  {
+   "id": "c06",
+   "kind": "전시 글",
+   "writer": "교보아트스페이스",
+   "bio": "",
+   "title": "Humans with AI",
+   "source": "개인전 《Humans with AI》 전시 소개",
+   "year": "2025",
+   "intro": "AI를 가진 인간이라는 전시 제목의 뜻을 풀고, 인간의 창작물을 배운 AI가 오히려 인간 중심의 판단을 비추는 거울이라는 작가의 말을 소개한다.",
+   "full": "",
+   "works": [
+    "w50",
+    "w52"
+   ],
+   "en": {
+    "title": "Humans with AI",
+    "writer": "Kyobo Art Space",
+    "bio": "",
+    "source": "Introduction to the solo exhibition “Humans with AI”",
+    "intro": "Explains the title, humans who have AI, and presents the artist’s view that AI trained on human creations is a mirror reflecting human-centered judgment.",
+    "full": ""
+   },
+   "draft": [
+    "source",
+    "intro"
+   ]
+  },
+  {
+   "id": "c07",
+   "kind": "전시 글",
+   "writer": "화성시미디어센터",
+   "bio": "",
+   "title": "Unlimited Space Odyssey",
+   "source": "전시 엽서",
+   "year": "2016",
+   "intro": "우주를 주제로 김원화의 영상 작업을 모은 전시의 안내 글이다.",
+   "full": "",
+   "works": [
+    "w67",
+    "w68",
+    "w69"
+   ],
+   "en": {
+    "title": "Unlimited Space Odyssey",
+    "writer": "Hwaseong Media Center",
+    "bio": "",
+    "source": "Exhibition postcard",
+    "intro": "An introduction to an exhibition that gathered Kim Wonhwa’s video works on the theme of space.",
+    "full": ""
+   },
+   "draft": [
+    "writer",
+    "source",
+    "intro"
+   ]
+  },
+  {
+   "id": "c08",
+   "kind": "전시 글",
+   "writer": "송은",
+   "bio": "",
+   "title": "작가 소개 및 작품 설명 (국문·영문)",
+   "source": "《송은 × 언박싱 프로젝트: 생성적 형상들》",
+   "year": "2026",
+   "intro": "유리 정십이면체 안에서 끝없이 꺾이는 레이저를 사용자를 관찰하는 알고리즘의 시선에 빗대고, 그 시선에 결정을 맡기는 태도를 되묻는 작품으로 설명한다.",
+   "full": "",
+   "works": [
+    "w70"
+   ],
+   "en": {
+    "title": "Artist profile and work description (Korean, English)",
+    "writer": "SONGEUN",
+    "bio": "",
+    "source": "“SONGEUN × Unboxing Project: Generative Forms”",
+    "intro": "Compares the laser bending endlessly inside a glass dodecahedron to the algorithmic gaze that observes its users, and describes a work that questions the habit of leaving decisions to that gaze.",
+    "full": ""
+   },
+   "draft": [
+    "title",
+    "intro"
+   ]
+  }
+ ]
+}
