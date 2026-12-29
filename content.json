@@ -103,7 +103,7 @@
   },
   {
    "id": "flowing",
-   "name": "흐르는 방",
+   "name": "Flowing Room",
    "years": "2024–2025",
    "en": "Flowing Room",
    "text": "",
@@ -847,8 +847,8 @@
   {
    "id": "w45",
    "group": "flowing",
-   "title": "흐르는 방",
-   "sub": "Flowing Room",
+   "title": "Flowing Room",
+   "sub": "",
    "by": "",
    "year": "2024",
    "medium": "Single channel video (AI 생성 영상)",
@@ -898,7 +898,7 @@
    "id": "w53",
    "group": "flowing",
    "title": "Flowing Room 2",
-   "sub": "流动之室 2",
+   "sub": "",
    "by": "",
    "year": "2025",
    "medium": "Single channel video (AI 생성 애니메이션)",
@@ -909,9 +909,9 @@
    "text": "〈Flowing Room 2〉는 작가의 방을 무대로 AI가 생성한 초현실주의 애니메이션으로, 이른 아침부터 깊은 밤까지 시간의 흐름과 감정의 변화를 따라가는 여정을 그린다. 앨리스, 토끼, 로빈슨 크루소 같은 상상 속 인물들이 이곳에 함께 머물고, 일상의 공간은 그들과 함께 환상과 표류와 치유가 뒤섞인 장소로 조금씩 바뀌어 간다.",
    "images": [
     {
-     "src": "img/t/W53.webp",
-     "w": 386,
-     "h": 102,
+     "src": "img/w53-1.webp",
+     "w": 1268,
+     "h": 714,
      "cap": "",
      "en": ""
     }
@@ -1639,12 +1639,6 @@
      "title": "방으로 첨벙(Splash Into the Room) video",
      "length": "6:20",
      "en": "Splash Into the Room, video"
-    },
-    {
-     "url": "https://youtu.be/v7n6oLSHFFo",
-     "title": "방으로 첨벙 Video(Splash into the Room Video)",
-     "length": "6:20",
-     "en": "Splash into the Room Video"
     }
    ],
    "open": [],
@@ -2273,12 +2267,6 @@
     }
    ],
    "videos": [
-    {
-     "url": "https://vimeo.com/312030188",
-     "title": "Jam-sil Space Center Observatory, 2012-2017",
-     "length": "0:34",
-     "en": "Jam-sil Space Center Observatory, 2012-2017"
-    },
     {
      "url": "https://vimeo.com/116308732",
      "title": "Space Center Jamsil Observatory",
@@ -2959,12 +2947,6 @@
      "title": "Chill Dude Chill, 2022, K&H(Kim Wonhwa, Hyun Changmin)",
      "length": "4:18",
      "en": "Chill Dude Chill, 2022, K&H(Kim Wonhwa, Hyun Changmin)"
-    },
-    {
-     "url": "https://youtu.be/BRXBrZvcI_U",
-     "title": "Chill Dude Chill preview",
-     "length": "4:18",
-     "en": "Chill Dude Chill preview"
     }
    ],
    "open": [],
