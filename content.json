@@ -647,8 +647,8 @@
   {
    "id": "w62",
    "group": "rereflection",
-   "title": "큰 십이면체 안의 레이트레이싱 2",
-   "sub": "Ray Tracing in Great Dodecahedron 2",
+   "title": "큰 십이면체 안의 레이트레이싱 2 PRINT",
+   "sub": "Ray Tracing in Great Dodecahedron 2 PRINT",
    "by": "",
    "year": "2026",
    "medium": "Pigment print",
@@ -671,7 +671,7 @@
    "front": true,
    "hidden": false,
    "en": {
-    "title": "Ray Tracing in Great Dodecahedron 2",
+    "title": "Ray Tracing in Great Dodecahedron 2 PRINT",
     "sub": "",
     "by": "",
     "medium": "Pigment print",
@@ -772,14 +772,15 @@
   {
    "id": "w61",
    "group": "rereflection",
-   "title": "Ray tracing 프린트 9점",
-   "sub": "Diamond, Great Dodecahedron, Great Hexagonal Pillar, Octahedron, Dodecahedron, Small Stellated Dodecahedron, Stella Octangula, Stellated Cube, Tetrahedron",
+   "title": "Ray tracing PRINT",
+   "sub": "Ray tracing in Diamond PRINT, Ray tracing in Great Dodecahedron PRINT, Ray tracing in Great Hexagonal Pillar PRINT, Ray tracing in Octahedron PRINT, Ray tracing in Dodecahedron PRINT, Ray tracing in Small Stellated Dodecahedron PRINT, Ray tracing in Stella Octangula PRINT, Ray tracing in Stellated Cube PRINT, Ray tracing in Tetrahedron PRINT",
    "by": "",
    "year": "2026",
    "medium": "Pigment print (9점)",
    "size": "15×15cm each",
    "shows": [
-    "개인전 《Re-reflection: The Gaze Room》, Discourse on Art(2026.2.11–3.7)"
+    "개인전 《Re-reflection: The Gaze Room》, Discourse on Art(2026.2.11–3.7)",
+    "송은미술대상 25주년 기념 《송은 × 언박싱 프로젝트: 생성적 형상들》, 송은(2026.8.19–10.10), 출품 4점: 스텔라드 큐브에서의 레이 트레이싱 PRINT, 큰 십이면체에서의 레이 트레이싱 PRINT, 다이아몬드에서의 레이 트레이싱 PRINT, 정십이면체에서의 레이 트레이싱 PRINT"
    ],
    "text": "",
    "images": [
@@ -789,6 +790,13 @@
      "h": 290,
      "cap": "",
      "en": ""
+    },
+    {
+     "src": "img/w70-1.webp",
+     "w": 2000,
+     "h": 1500,
+     "cap": "© SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. 사진: 이의록, 최요한",
+     "en": "© SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. Photo: Lee Euirock, Choi Yohan"
     }
    ],
    "videos": [],
@@ -796,14 +804,15 @@
    "front": false,
    "hidden": false,
    "en": {
-    "title": "Ray tracing, nine prints",
-    "sub": "Diamond, Great Dodecahedron, Great Hexagonal Pillar, Octahedron, Dodecahedron, Small Stellated Dodecahedron, Stella Octangula, Stellated Cube, Tetrahedron",
+    "title": "Ray tracing PRINT",
+    "sub": "Ray tracing in Diamond PRINT, Ray tracing in Great Dodecahedron PRINT, Ray tracing in Great Hexagonal Pillar PRINT, Ray tracing in Octahedron PRINT, Ray tracing in Dodecahedron PRINT, Ray tracing in Small Stellated Dodecahedron PRINT, Ray tracing in Stella Octangula PRINT, Ray tracing in Stellated Cube PRINT, Ray tracing in Tetrahedron PRINT",
     "by": "",
     "medium": "Pigment print (9 pieces)",
     "size": "15×15cm each",
     "text": "",
     "shows": [
-     "Solo exhibition “Re-reflection: The Gaze Room”, Discourse on Art, Seoul (2026.2.11–3.7)"
+     "Solo exhibition “Re-reflection: The Gaze Room”, Discourse on Art, Seoul (2026.2.11–3.7)",
+     "“SONGEUN × Unboxing Project: Generative Forms”, SONGEUN, Seoul (2026.8.19–10.10), 25th anniversary of the SONGEUN Art Award. Four prints shown: Ray tracing in Stellated Cube PRINT, Ray tracing in Great Dodecahedron PRINT, Ray tracing in Diamond PRINT, Ray tracing in Dodecahedron PRINT"
     ],
     "from": ""
    },
@@ -816,10 +825,10 @@
    "id": "w70",
    "group": "rereflection",
    "title": "정십이면체에서의 레이 트레이싱",
-   "sub": "Ray Tracing in Dodecahedron",
+   "sub": "Ray tracing in Dodecahedron",
    "by": "",
    "year": "2026",
-   "medium": "물을 채운 유리 정십이면체, 녹색 레이저 광학 설치, pigment print 4점",
+   "medium": "물을 채운 유리 정십이면체, 녹색 레이저 광학 설치",
    "size": "유리 23.3×24.5×21.5cm, 좌대 포함 28.5×28.5×47.7cm",
    "shows": [
     "송은미술대상 25주년 기념 《송은 × 언박싱 프로젝트: 생성적 형상들》, 송은(2026.8.19–10.10)"
@@ -860,10 +869,10 @@
    "front": false,
    "hidden": false,
    "en": {
-    "title": "Ray Tracing in Dodecahedron",
+    "title": "Ray tracing in Dodecahedron",
     "sub": "",
     "by": "",
-    "medium": "Glass dodecahedron filled with water, green laser optical installation, 4 pigment prints",
+    "medium": "Glass dodecahedron filled with water, green laser optical installation",
     "size": "Glass 23.3×24.5×21.5cm, with pedestal 28.5×28.5×47.7cm",
     "text": "An installation that sends a green laser beam into a glass dodecahedron filled with water and makes visible the path of total internal reflection inside it.\n\nUnable to leave the transparent glass, the light bends and refracts without end and forms a complex net. It is a metaphor for the “algorithmic gaze” of artificial intelligence, which constantly watches its users and turns them into data. No one ever escapes the space of that seamless gaze.\n\nYet what the work finally sets out to describe is not the fatigue of being watched. Paradoxically, users lose the will to escape the gaze and come to lean on it, letting the machine decide for them and entrusting it with the direction of their lives. The alluring, abstract geometry of light filling the dodecahedron pictures the contradictory inner landscape of people today, who are taken in by the gaze of AI and gladly feel relieved.",
     "shows": [
