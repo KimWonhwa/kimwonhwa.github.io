@@ -13,7 +13,7 @@ const A=Object.fromEntries(['style.css','render.js','site.js','admin.js','github
 write('assets/icon.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32"/><circle cx="16" cy="16" r="8" fill="#ff4a33"/></svg>');
 const at={ko:r=>'/'+(r?r+'/':''),en:r=>'/en/'+(r?r+'/':'')},opts=l=>({lang:l,href:at[l],base:'/',alt:LANG.length>1?at[l==='ko'?'en':'ko']:null,posters:true}),P={ko:K.make(C,opts('ko')),en:K.make(C,opts('en'))};
 const cut=s=>{s=String(s||'').replace(/\s+/g,' ').trim();return s.length>150?s.slice(0,149).replace(/\s\S*$/,'')+'…':s};
-const FONT='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600&amp;display=swap">';
+const FONT='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&amp;display=swap">';
 const json=o=>`<script type="application/ld+json">${JSON.stringify(o).replace(/</g,'\\u003c')}</script>`;
 const shell=(p,l,bar,main)=>`<div class="page"><header class="bar">${bar}</header>\n<main>${main}</main><div class="foot">${p.foot()}</div></div>\n<div class="veil"></div><aside class="menu" id="menu" aria-label="${p.L.pmenu}"><button type="button" class="shut">${p.L.close}</button><div>${p.menu()}</div></aside>`;
 const urls=[];
