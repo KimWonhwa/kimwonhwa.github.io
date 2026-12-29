@@ -521,9 +521,7 @@
     }
    ],
    "videos": [],
-   "open": [
-    "size"
-   ],
+   "open": [],
    "front": false,
    "hidden": false,
    "en": {
@@ -3627,8 +3625,8 @@
    "writer": "유원준",
    "bio": "매체미학, 앨리스온 디렉터",
    "title": "현재에서 시도된 미래. 라디오키트 세대의 유토피아적 기술-세계 파괴하기",
-   "source": "작가 평론 (국문·영문)",
-   "year": "",
+   "source": "인천아트플랫폼 입주작가 도록 (국문·영문)",
+   "year": "2013",
    "intro": "과학상자와 라디오키트로 미래를 꿈꾼 1980년대 세대의 감수성에서 출발한다. 바나나맛 우유를 개발 시대의 알레고리로, Launch Pad를 가상과 현실이 만나는 자리로 읽는다.",
    "full": "",
    "works": [
@@ -3648,7 +3646,7 @@
     "title": "Future, Attempted by Present. Radio Kit Generation Destroying Utopian Technology-World",
     "writer": "Yoo Won-joon",
     "bio": "Art critic, director of AliceOn",
-    "source": "Essay on the artist (Korean, English)",
+    "source": "Incheon Art Platform residency catalogue (Korean, English)",
     "intro": "Begins with the sensibility of a 1980s generation that dreamed of the future through science boxes and radio kits. It reads Banana Tasted Milk as an allegory of the era of development, and Launch Pad as the point where the virtual and the real meet.",
     "full": ""
    },
@@ -3662,8 +3660,8 @@
    "writer": "이재준",
    "bio": "미학",
    "title": "평행하게 돌돌말린 '아이러니 프로세싱'",
-   "source": "작가 평론",
-   "year": "",
+   "source": "난지미술창작스튜디오 입주작가 도록",
+   "year": "2012",
    "intro": "진짜와 가짜 사이의 바나나맛 우유에서 시작해, 끝없이 도는 성장의 고리를 보여 주는 〈Generator〉와 부풀려진 허구로서의 로켓을 거친다. 첨단 기술 자체를 아이러니를 만들어 내는 매체로 본다.",
    "full": "",
    "works": [
@@ -3684,7 +3682,7 @@
     "title": "“Irony Processing” Rolled Up in Parallel",
     "writer": "Lee Jaejoon",
     "bio": "Aesthetics",
-    "source": "Essay on the artist",
+    "source": "SeMA Nanji Residency catalogue",
     "intro": "Starts from a banana milk that sits between the real and the fake, and passes through Generator, with its endless loop of growth, to the rocket as inflated fiction. It sees advanced technology itself as the medium that produces irony.",
     "full": ""
    },
