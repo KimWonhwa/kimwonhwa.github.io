@@ -816,7 +816,7 @@
    "id": "w70",
    "group": "rereflection",
    "title": "정십이면체에서의 레이 트레이싱",
-   "sub": "Ray tracing in Dodecahedron",
+   "sub": "Ray Tracing in Dodecahedron",
    "by": "",
    "year": "2026",
    "medium": "물을 채운 유리 정십이면체, 녹색 레이저 광학 설치, pigment print 4점",
@@ -827,11 +827,32 @@
    "text": "물이 채워진 정십이면체(Dodecahedron) 유리 구조 내부로 그린 레이저 빔(Green Laser)을 투사하여, 그 안에서 발생하는 전반사(Total Internal Reflection)의 궤적을 시각화한 설치 작업이다.\n\n빛(레이저)은 투명한 유리 구조의 경계를 벗어나지 못한 채 내부에서 끝없이 꺾이고 굴절되며 복잡한 빛의 그물을 형성한다. 이는 현대 사회에서 사용자를 언제나 감시하고 데이터화하는 인공지능의 ‘알고리즘적 시선’을 은유한다. 인간은 결코 그 빈틈없는 시선의 공간에서 벗어나지 못한다.\n\n그러나 이 작품이 궁극적으로 묘사하고자 하는 것은 감시당하는 인간의 피로가 아니다. 역설적이게도 사용자는 그 시선에서 벗어날 의지를 상실한 채, 오히려 타자화된 기계의 시선에 의지하여 자신의 의사를 결정하고 삶의 방향을 위탁한다. 빛이 정십이면체 내부를 가득 채우며 만들어내는 매혹적이고 추상적인 기하학적 형태는, AI의 응시에 포섭되어 기꺼이 안도감을 느끼는 현대인의 모순된 내면 풍경을 추상적으로 시각화한 것이다.",
    "images": [
     {
-     "src": "img/t/W70.webp",
-     "w": 640,
-     "h": 482,
-     "cap": "",
-     "en": ""
+     "src": "img/w70-1.webp",
+     "w": 2000,
+     "h": 1500,
+     "cap": "© SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. 사진: 이의록, 최요한",
+     "en": "© SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. Photo: Lee Euirock, Choi Yohan"
+    },
+    {
+     "src": "img/w70-2.webp",
+     "w": 1495,
+     "h": 1993,
+     "cap": "© SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. 사진: 이의록, 최요한",
+     "en": "© SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. Photo: Lee Euirock, Choi Yohan"
+    },
+    {
+     "src": "img/w70-3.webp",
+     "w": 2000,
+     "h": 1499,
+     "cap": "전시 전경, 송은 1층 로비. © SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. 사진: 이의록, 최요한",
+     "en": "Exhibition view, 1st floor lobby, SONGEUN. © SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. Photo: Lee Euirock, Choi Yohan"
+    },
+    {
+     "src": "img/w70-4.webp",
+     "w": 2000,
+     "h": 1500,
+     "cap": "전시 전경, 송은 외부 LED. © SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. 사진: 이의록, 최요한",
+     "en": "Exhibition view, outdoor LED, SONGEUN. © SONGEUN Art and Cultural Foundation and the Artists. All rights reserved. Photo: Lee Euirock, Choi Yohan"
     }
    ],
    "videos": [],
@@ -839,7 +860,7 @@
    "front": false,
    "hidden": false,
    "en": {
-    "title": "Ray tracing in Dodecahedron",
+    "title": "Ray Tracing in Dodecahedron",
     "sub": "",
     "by": "",
     "medium": "Glass dodecahedron filled with water, green laser optical installation, 4 pigment prints",
