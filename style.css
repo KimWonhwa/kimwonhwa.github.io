@@ -1,7 +1,7 @@
 :root{color-scheme:dark;--bg:#000;--ink:#f3f3f1;--dim:#a2a29e;--line:#2c2c2b;--red:#ff4a33;--gut:clamp(16px,5vw,88px);--bar:64px}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--bg);scroll-padding-top:calc(var(--bar) + 16px)}
-body{margin:0;color:var(--ink);background:var(--bg);font:400 11.9px/1.7 "Nanum Myeongjo","AppleMyungjo","Batang",serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+body{margin:0;color:var(--ink);background:var(--bg);font:400 11.9px/1.7 "Nanum Gothic","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
 h1,h2,h3,p,ul,figure{margin:0;padding:0}ul{list-style:none}
 h1,h2,h3{font-weight:400;line-height:1.2;text-wrap:balance}
 img{display:block;height:auto;background:#141414}
